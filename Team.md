@@ -1,9 +1,9 @@
 # We are...
 * Alon Shmilovich - [alonshmilo](https://github.com/alonshmilo)
-* Yoad Shiran - [sh00ki][https://github.com/sh00ki]
-* Moria Rabayoff - [moria0525][https://github.com/moria0525]
-* Dor Harel - [Dor-H][https://github.com/Dor-H]
-* Barak Turgeman - [Think-Smart][https://github.com/Think-Smart]
+* Yoad Shiran - [sh00ki](https://github.com/sh00ki)
+* Moria Rabayoff - [moria0525](https://github.com/moria0525)
+* Dor Harel - [Dor-H](https://github.com/Dor-H)
+* Barak Turgeman - [Think-Smart](https://github.com/Think-Smart)
 
 ### Team Diversity
 We are a team of 4 men and 1 woman.
@@ -14,11 +14,11 @@ We are a team of 4 men and 1 woman.
 * **Barak** ()
 
 ### Our Client
-Our client is the organisation MadeinJLM. MadeinJLM is a community-based non for profit organization, established in 2012 by Hanan Brand, Roy Munin and Uriel Shuraki. Their main goal is connecting, growing and empowering Jerusalem's startup and tech community. You can view their site [here][http://madeinjlm.org].
+Our client is the organisation MadeinJLM. MadeinJLM is a community-based non for profit organization, established in 2012 by Hanan Brand, Roy Munin and Uriel Shuraki. Their main goal is connecting, growing and empowering Jerusalem's startup and tech community. You can view their site [here](http://madeinjlm.org).
 
 ### Other members
-Our app will be the students-side app. There is also a different project that handles the companies-side, which is managed [here][https://github.com/RoiZundak/madeJLM-Company]
+Our app will be the students-side app. There is also a different project that handles the companies-side, which is managed [here](https://github.com/RoiZundak/madeJLM-Company)
 
 ### Contact us:
 Through our Github users.
-And through [e-mail][madeinjlm.jce@gmail.com]
+And through [e-mail](madeinjlm.jce@gmail.com)
