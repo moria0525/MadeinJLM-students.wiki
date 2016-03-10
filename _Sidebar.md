@@ -1,7 +1,7 @@
 * [[Home]]
-* Materials
+* Materials:
     * [[Project Inception and Planing]]     
     * [[User manual]]
 * [[Team]]
-* others
+* others:
     * course [Schedule](http://jce-il.github.io/se-class16b/schedule/)
