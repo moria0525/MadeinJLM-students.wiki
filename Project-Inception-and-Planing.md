@@ -1,5 +1,13 @@
 # Project Inception and Planing
 
+Our app is one side of a system that finds job for students. This application differs from others in that the student won't be able to see the jobs, just build a profile with ability to add Resume, Career portfolio, recommendation and all the relevant data.
+The companies will have a big Data Base with profiles of students that search for job with all the data they need to find the most suitable employee for them.
+Features:
+* Activation button for relevance (looking for a job right now or not)
+* Who watch my profile? Push notification of companies that watch my profile.
+* Expose watch, number of companies that watched your resume/ Career portfolio
+* Messages system: a message from a company that interested in you and job interview reservation.
+
 ### Developing
 
 
