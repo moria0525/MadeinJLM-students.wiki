@@ -15,6 +15,7 @@ We are a team of 4 men and 1 woman.
 
 ### Contact us:
 Through our Github users.
+
 And through madeinjlm.jce@gmail.com
 
 ### Our Client
