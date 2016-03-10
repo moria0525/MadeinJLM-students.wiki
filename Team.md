@@ -13,6 +13,10 @@ We are a team of 4 men and 1 woman.
 * **Dor** (29) lives in Jerusalem, served at the Israeli Defence Forces, worked at Intel as a process level 2, an instructor and area coordinator.
 * **Barak** (25) Lives in Jerusalem, served at the Israeli Defence Forces, web programmer and works at the firm "Think-Smart".
 
+### Contact us:
+Through our Github users.
+And through madeinjlm.jce@gmail.com
+
 ### Our Client
 Our client is the organisation MadeinJLM. MadeinJLM is a community-based non for profit organization, established in 2012 by Hanan Brand, Roy Munin and Uriel Shuraki. Their main goal is connecting, growing and empowering Jerusalem's startup and tech community. You can view their site [here](http://madeinjlm.org).
 
@@ -30,8 +34,4 @@ Project maintainers have the right and responsibility to remove, edit, or reject
 
 Instances of abusive, harassing, or otherwise unacceptable behavior may be reported by opening an issue or contacting one or more of the project maintainers.
 
-This Code of Conduct is adapted from the Contributor Covenant, version 1.0.0, available [from](http://contributor-covenant.org/version/1/0/0/)
-
-### Contact us:
-Through our Github users.
-And through madeinjlm.jce@gmail.com
+This Code of Conduct is adapted from the Contributor Covenant, version 1.0.0, available from [here](http://contributor-covenant.org/version/1/0/0/)
