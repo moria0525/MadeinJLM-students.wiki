@@ -9,6 +9,6 @@
 We are a team of 4 men and 1 woman.
 * **Alon** (30) lives in Jerusalem, was born in Nahariya, served in the Israeli Air-Force (IAF) as a regular and a professional soldier as an instructor.
 * **Yoad** ()
-* **Moriah** (22) lives in Jerusalem, used to volunteer in "yedidim", served at national-service in the Ministry of Education and  manages "new-media"
+* **Moria** (22) lives in Jerusalem, used to volunteer in "yedidim", served at national-service in the Ministry of Education and  manages "new-media"
 * **Dor** (29) lives in Jerusalem, served at the Israeli Defence Forces, worked at Intel as a process level 2, an instructor and area coordinator.
 * **Barak** ()
