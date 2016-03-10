@@ -21,4 +21,4 @@ Our app will be the students-side app. There is also a different project that ha
 
 ### Contact us:
 Through our Github users.
-And through [e-mail](madeinjlm.jce@gmail.com)
+And through madeinjlm.jce@gmail.com
