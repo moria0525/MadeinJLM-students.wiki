@@ -12,3 +12,13 @@ We are a team of 4 men and 1 woman.
 * **Moria** (22) lives in Jerusalem, used to volunteer in "yedidim", served at national-service in the Ministry of Education and  manages "new-media"
 * **Dor** (29) lives in Jerusalem, served at the Israeli Defence Forces, worked at Intel as a process level 2, an instructor and area coordinator.
 * **Barak** ()
+
+### Our Client
+Our client is the organisation MadeinJLM. MadeinJLM is a community-based non for profit organization, established in 2012 by Hanan Brand, Roy Munin and Uriel Shuraki. Their main goal is connecting, growing and empowering Jerusalem's startup and tech community. You can view their site [here][http://madeinjlm.org].
+
+### Other members
+Our app will be the students-side app. There is also a different project that handles the companies-side, which is managed [here][https://github.com/RoiZundak/madeJLM-Company]
+
+### Contact us:
+Through our Github users.
+And through [e-mail][madeinjlm.jce@gmail.com]
