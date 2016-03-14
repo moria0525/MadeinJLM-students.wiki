@@ -9,7 +9,7 @@ Features:
 * Messages system: a message from a company that interested in you and job interview reservation.
 
 ### Developing
-Link to initial statement of work [SOW]()
+Link to initial statement of work [SOW](https://github.com/moria0525/MadeinJLM-students/blob/master/docs/idea.pdf)
 
 ### Product features
 This is initial features of the application:
