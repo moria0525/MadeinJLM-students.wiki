@@ -31,10 +31,10 @@ This is initial features of the application:
 
 
 ### Development Environment
-In this project we will use html, css, javascript, angular.js, node.js
+In this project we will use html, css, javascript, angular.js, node.js for server. This project is developed in parallel to another team that is developing the application for companies. In a joint work with them, we will decide how to develop and and what to use, what exact role every team will have.
 
 ### Product distribution
-The project will be distributed in [azure](https://azure.microsoft.com)
+The project will be distributed in [azure](https://azure.microsoft.com).
 
 ### Code Sharing
 The project will entirely be posted in github, [in this site](https://github.com/moria0525/MadeinJLM-students)
