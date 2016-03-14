@@ -48,8 +48,8 @@ The project will entirely be posted in github, [in this site](https://github.com
 <img src="https://github.com/moria0525/MadeinJLM-students/blob/master/AngularJS.jpg" width="130px" height="50px" />
 
 ### Environment
-<br>
-Brackets 
+
+Brackets <br>
 
 <a href="http://www.brackets.io/">
 <img src="https://github.com/moria0525/MadeinJLM-students/blob/master/brackets-editor-logo.jpg" width="50px" height="50px" 
