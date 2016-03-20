@@ -1,4 +1,4 @@
 # SRS - Software Requirements Specification
 
 ## SRS External Document:
-[link](www.google.com)
+[link](https://github.com/moria0525/MadeinJLM-students/wiki/SRS-Review-Summary)
