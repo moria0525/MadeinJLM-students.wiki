@@ -1,4 +1,5 @@
-SRS Review for the project MadeinJLM for students
+SRS Review for the project MadeinJLM for students.
+
 Date: March 21st, 2016
 
 |   #   | Issue                 |
