@@ -5,7 +5,7 @@
 ### Main Product Features & Capabilities
 
 ## Related Documentation
-* Risk management 
+* [Riske management](Project Inception and Planing|Risks management) 
 * User manual
 * SDS Review summary
 
