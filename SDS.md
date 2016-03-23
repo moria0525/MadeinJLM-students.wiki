@@ -2,7 +2,7 @@
 
 ## Introduction Document Goals
 
-# Main Product Features & Capabilities
+### Main Product Features & Capabilities
 
 ## Related Documentation
 * Risk management 
@@ -11,14 +11,14 @@
 
 ## UML Modeling
 
-## Deployment Diagrams
+### Deployment Diagrams
 
-## CRC Cards & Class Diagrams
+### CRC Cards & Class Diagrams
 
-## Behaviour : Sequence and/or State Diagrams
+### Behaviour : Sequence and/or State Diagrams
 
-## Persistence
+### Persistence
 
-## Non-functional Requirements
+### Non-functional Requirements
 
-## Initial Test Plan (optional)
+### Initial Test Plan (optional)
