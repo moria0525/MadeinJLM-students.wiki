@@ -5,7 +5,7 @@
 ### Main Product Features & Capabilities
 
 ## Related Documentation
-* [Riske management](Project Inception and Planing|Risks management) 
+* [Risk management](https://github.com/moria0525/MadeinJLM-students/wiki/Project-Inception-and-Planing#risks-management|Risks management) 
 * User manual
 * SDS Review summary
 
