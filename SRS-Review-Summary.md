@@ -12,5 +12,7 @@ Tasks Following the SRS Review are as follows:
 
 |   #    | Task                 | Assigned to    | Status                                                           |
 |-------|-----------------------|----------------|------------------------------------------------------------------|
-|   1   |..........             |                |                                                                  |
-|   2   |..........             |                |                                                                  |
+|1| Schedule an appointment with the customer to discuss requirements|Alon | Done |
+|2| Add new features to the requirements documents | Dor/Moria | At progress|
+|3| Add the organisation as stakeholder | Yoad | Done|
+|4| Add actor "companies" | Barak | Done|
