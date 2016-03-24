@@ -20,6 +20,7 @@
 ## Behaviour : Sequence and/or State Diagrams
 
 * [Sequence Diagram for Sign-in] (https://github.com/moria0525/MadeinJLM-students/blob/master/UML-s/SignInSequence.jpg?raw=true | Sequence Diagram for Sign-in )
+* [Sequence Diagram for Sign-up] (https://github.com/moria0525/MadeinJLM-students/blob/master/UML-s/SignUp%20Sequence.jpg?raw=true | Sequence Diagram for Sign-up )
 
 ### Persistence
 
