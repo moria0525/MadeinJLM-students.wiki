@@ -19,6 +19,8 @@
 
 ### Behaviour : Sequence and/or State Diagrams
 
+## [Sequence Diagram for Sign-in] (https://github.com/moria0525/MadeinJLM-students/blob/master/UML-s/SignInSequence.jpg?raw=true | Sequence Diagram for Sign-in )
+
 ### Persistence
 
 ### Non-functional Requirements
