@@ -15,7 +15,7 @@
 
 ### [CRC Cards ] (https://raw.githubusercontent.com/moria0525/MadeinJLM-students/e7273530fa638417b261b988190ed7e3523fbbf8/UML-s/CRC.png | CRC Cards)
 
-### [Class Diagrams] (https://raw.githubusercontent.com/moria0525/MadeinJLM-students/e7273530fa638417b261b988190ed7e3523fbbf8/UML-s/SDSUML.jpg | Class Diagrams )
+### [Class Diagrams] (MadeinJLM-students/UML-s/SDSUML.jpg | Class Diagrams )
 
 ### Behaviour : Sequence and/or State Diagrams
 
