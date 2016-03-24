@@ -11,9 +11,9 @@
 
 ## UML Modeling
 
-### [Deployment Diagrams] (https://raw.githubusercontent.com/moria0525/MadeinJLM-students/e7273530fa638417b261b988190ed7e3523fbbf8/UML-s/deployment%20diagram.png | Deployment Diagrams) 
+### [Deployment Diagrams] (https://github.com/moria0525/MadeinJLM-students/blob/e7273530fa638417b261b988190ed7e3523fbbf8/UML-s/deployment%20diagram.png?raw=true | Deployment Diagrams) 
 
-### [CRC Cards ] (https://raw.githubusercontent.com/moria0525/MadeinJLM-students/e7273530fa638417b261b988190ed7e3523fbbf8/UML-s/CRC.png | CRC Cards)
+### [CRC Cards ] (https://github.com/moria0525/MadeinJLM-students/blob/e7273530fa638417b261b988190ed7e3523fbbf8/UML-s/CRC.png?raw=true | CRC Cards)
 
 ### [Class Diagrams] (https://github.com/moria0525/MadeinJLM-students/blob/e7273530fa638417b261b988190ed7e3523fbbf8/UML-s/SDSUML.jpg?raw=true | Class Diagrams )
 
