@@ -11,15 +11,15 @@
 
 ## UML Modeling
 
-#### [Deployment Diagrams] (https://github.com/moria0525/MadeinJLM-students/blob/e7273530fa638417b261b988190ed7e3523fbbf8/UML-s/deployment%20diagram.png?raw=true | Deployment Diagrams) 
+* [Deployment Diagrams] (https://github.com/moria0525/MadeinJLM-students/blob/e7273530fa638417b261b988190ed7e3523fbbf8/UML-s/deployment%20diagram.png?raw=true | Deployment Diagrams) 
 
-#### [CRC Cards ] (https://github.com/moria0525/MadeinJLM-students/blob/e7273530fa638417b261b988190ed7e3523fbbf8/UML-s/CRC.png?raw=true | CRC Cards)
+* [CRC Cards ] (https://github.com/moria0525/MadeinJLM-students/blob/e7273530fa638417b261b988190ed7e3523fbbf8/UML-s/CRC.png?raw=true | CRC Cards)
 
-#### [Class Diagrams] (https://github.com/moria0525/MadeinJLM-students/blob/e7273530fa638417b261b988190ed7e3523fbbf8/UML-s/SDSUML.jpg?raw=true | Class Diagrams )
+* [Class Diagrams] (https://github.com/moria0525/MadeinJLM-students/blob/e7273530fa638417b261b988190ed7e3523fbbf8/UML-s/SDSUML.jpg?raw=true | Class Diagrams )
 
 ## Behaviour : Sequence and/or State Diagrams
 
-#### [Sequence Diagram for Sign-in] (https://github.com/moria0525/MadeinJLM-students/blob/master/UML-s/SignInSequence.jpg?raw=true | Sequence Diagram for Sign-in )
+* [Sequence Diagram for Sign-in] (https://github.com/moria0525/MadeinJLM-students/blob/master/UML-s/SignInSequence.jpg?raw=true | Sequence Diagram for Sign-in )
 
 ### Persistence
 
