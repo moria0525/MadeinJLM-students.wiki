@@ -39,7 +39,7 @@
 * a simple interface that can be understood quickly.
 * The system will work with MySQL database.
 * The system will require the user when registering to agree the terms of use of the organization.
-* Registration to be free.
+* The Registration to be free.
 
 
 
