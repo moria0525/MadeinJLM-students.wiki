@@ -22,18 +22,18 @@
 
 <img src="https://github.com/moria0525/MadeinJLM-students/blob/e7273530fa638417b261b988190ed7e3523fbbf8/UML-s/SDSUML.jpg?raw=true">
 
-## 3. Behaviour : Sequence and/or State Diagrams
+### Behaviour : Sequence and/or State Diagrams
 
 * Sequence Diagram for Sign-in:
  <img src="https://github.com/moria0525/MadeinJLM-students/blob/master/UML-s/SignInSequence.jpg?raw=true">
 * Sequence Diagram for Sign-up:
 <img src="https://github.com/moria0525/MadeinJLM-students/blob/master/UML-s/SignUp%20Sequence.jpg?raw=true">
 
-## 4. Persistence
+## 3. Persistence
 
-## 5. Non-functional Requirements
+## 4. Non-functional Requirements
 
-## 6. Risk Management
+## 5. Risk Management
        | Risk                  | Severity   |Probability | Response                                                           |
 |-------|-----------------------|-------------|----|--------------------------------------------------------------------|
 |   1   |Lack of Knowledge      | 3 |2| Make a pre-work to check the technical knowledge|
@@ -50,9 +50,9 @@ Legend:
 * Severity from 1 (low) to 3 (high).
 * Probability from 1 (low) to 3 (high).
 
-## [7. User Manual](https://github.com/moria0525/MadeinJLM-students/wiki/User-Manual)
+## [6. User Manual](https://github.com/moria0525/MadeinJLM-students/wiki/User-Manual)
 
-## 8. Initial Test Plan (optional)
+## 7. Initial Test Plan (optional)
 
 
 </br>
