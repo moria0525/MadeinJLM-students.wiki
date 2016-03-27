@@ -5,8 +5,8 @@
 ### Introduction Document Goals
 
 ### Related Documentation
-* User manual
 * SDS Review summary
+* Team-Client conversation
 
 ## 2. UML Modeling
 
