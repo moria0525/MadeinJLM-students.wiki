@@ -103,7 +103,15 @@ Legend:
 
 ## [6. User Manual](https://github.com/moria0525/MadeinJLM-students/wiki/User-Manual)
 
-## 7. Initial Test Plan (optional)
+## 7. Initial Test Plan
+This is an initial test plan. This plan will be change through the development process.
+
+* Accessing from different browsers.
+* Opening accounts from different positions.
+* Editing the profile in different sorts of data.
+* Uploading all types of files that are allowed.
+* Erasing files, fields and the profile itself.
+* Check the admin's ability.
 
 
 </br>
