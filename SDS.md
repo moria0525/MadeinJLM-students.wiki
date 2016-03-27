@@ -32,6 +32,13 @@
 ## 3. Persistence
 
 ## 4. Non-functional Requirements
+*Verification will be by e-mail and password.
+*The password Encrypted using MD5.
+*The organization was based server Linux with WHM and Cpanel.
+*The database should be quick.
+*a simple interface that can be understood quickly.
+
+
 
 ## 5. Risk Management
        | Risk                  | Severity   |Probability | Response                                                           |
