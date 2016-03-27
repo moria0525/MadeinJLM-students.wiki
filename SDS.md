@@ -14,7 +14,9 @@ The goal of design page are:
 * Realizing preparation clearly code
 * Focus on the developments we should think about in advance, before we start coding.
 
-In this document you will find several diagrams: Deployment 
+In this document you will find several diagrams: Deployment diagram, CRC Cards, Class diagram and sequence diagrams.
+
+
 
 ### Introduction Document Goals
 
@@ -36,7 +38,7 @@ In this document you will find several diagrams: Deployment
 
 <img src="https://github.com/moria0525/MadeinJLM-students/blob/e7273530fa638417b261b988190ed7e3523fbbf8/UML-s/SDSUML.jpg?raw=true">
 
-### Behaviour : Sequence and/or State Diagrams
+### Behaviour : Sequence Diagrams
 
 * Sequence Diagram for Sign-in:
  <img src="https://github.com/moria0525/MadeinJLM-students/blob/master/UML-s/SignInSequence.jpg?raw=true">
