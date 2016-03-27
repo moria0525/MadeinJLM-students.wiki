@@ -24,7 +24,7 @@ In this document you will find several diagrams: Deployment diagram, CRC Cards, 
 
 
 ### Related Documentation
-* SDS Review summary
+* [SDS Review summary](https://github.com/moria0525/MadeinJLM-students/wiki/SDS-Review-Summary)
 * Team-Client conversation
 
 ## 2. UML Modeling
