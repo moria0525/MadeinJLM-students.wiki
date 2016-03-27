@@ -1,6 +1,6 @@
 # SDS - Software Design Specification
 
-## Main Product Features & Capabilities
+## 1. Main Product Features & Capabilities
 
 ### Introduction Document Goals
 
@@ -8,7 +8,7 @@
 * User manual
 * SDS Review summary
 
-## UML Modeling
+## 2. UML Modeling
 
 * Deployment Diagrams:
 
@@ -22,16 +22,16 @@
 
 <img src="https://github.com/moria0525/MadeinJLM-students/blob/e7273530fa638417b261b988190ed7e3523fbbf8/UML-s/SDSUML.jpg?raw=true">
 
-## Behaviour : Sequence and/or State Diagrams
+## 3. Behaviour : Sequence and/or State Diagrams
 
 * Sequence Diagram for Sign-in:
  <img src="https://github.com/moria0525/MadeinJLM-students/blob/master/UML-s/SignInSequence.jpg?raw=true">
 * Sequence Diagram for Sign-up:
 <img src="https://github.com/moria0525/MadeinJLM-students/blob/master/UML-s/SignUp%20Sequence.jpg?raw=true">
 
-## Persistence
+## 4. Persistence
 
-## Non-functional Requirements
+## 5. Non-functional Requirements
 
 ## Risk Management
 |       | Risk                  | Severity   |Probability | Response                                                           |
@@ -51,7 +51,9 @@ Legend:
 * Severity from 1 (low) to 3 (high).
 * Probability from 1 (low) to 3 (high).
 
-## Initial Test Plan (optional)
+## [5. User Manual](https://github.com/moria0525/MadeinJLM-students/wiki/User-Manual)
+
+## 6. Initial Test Plan (optional)
 
 
 
