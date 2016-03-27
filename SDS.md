@@ -33,7 +33,7 @@
 
 ## 5. Non-functional Requirements
 
-## Risk Management
+## 6. Risk Management
        | Risk                  | Severity   |Probability | Response                                                           |
 |-------|-----------------------|-------------|----|--------------------------------------------------------------------|
 |   1   |Lack of Knowledge      | 3 |2| Make a pre-work to check the technical knowledge|
@@ -50,9 +50,9 @@ Legend:
 * Severity from 1 (low) to 3 (high).
 * Probability from 1 (low) to 3 (high).
 
-## [6. User Manual](https://github.com/moria0525/MadeinJLM-students/wiki/User-Manual)
+## [7. User Manual](https://github.com/moria0525/MadeinJLM-students/wiki/User-Manual)
 
-## 7. Initial Test Plan (optional)
+## 8. Initial Test Plan (optional)
 
 
 </br>
