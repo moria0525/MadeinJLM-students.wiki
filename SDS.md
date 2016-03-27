@@ -19,7 +19,11 @@ The goal of design page are:
 
 In this document you will find several diagrams: Deployment diagram, CRC Cards, Class diagram and sequence diagrams.
 
+### Capabilities:
 
+|       | Main ability      | Description    | Risks                                                           |
+|-------|-------------------|----------------|-----------------------------------------------------------------|
+|..|..|..|..|
 
 
 
