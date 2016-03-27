@@ -72,6 +72,10 @@ In this document you will find several diagrams: Deployment diagram, CRC Cards, 
 
 ## 3. Persistence
 
+* All the data will be saved on mysql DataBase.
+* Data store structure:
+<img src="https://github.com/moria0525/MadeinJLM-students/blob/master/UML-s/data-store-structure.jpg?raw=true">
+
 ## 4. Non-functional Requirements
 * Verification will be by e-mail and password.
 * The password Encrypted using MD5.
