@@ -32,11 +32,11 @@
 ## 3. Persistence
 
 ## 4. Non-functional Requirements
-* Verification will be by e-mail and password.</br>
-* The password Encrypted using MD5.<br/>
-* The organization was based server Linux with WHM and Cpanel.</br>
-* The database should be quick.</br>
-* a simple interface that can be understood quickly.</br>
+* Verification will be by e-mail and password.
+* The password Encrypted using MD5.
+* The organization was based server Linux with WHM and Cpanel.
+* The database should be quick.
+* a simple interface that can be understood quickly.
 
 
 
