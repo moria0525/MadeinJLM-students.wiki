@@ -25,7 +25,7 @@
 
 ### Non-functional Requirements
 
-### Risk Management
+## Risk Management
 |       | Risk                  | Severity   |Probability | Response                                                           |
 |-------|-----------------------|-------------|----|--------------------------------------------------------------------|
 |   1   |Lack of Knowledge      | 3 |2| Make a pre-work to check the technical knowledge|
