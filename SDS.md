@@ -23,7 +23,21 @@ In this document you will find several diagrams: Deployment diagram, CRC Cards, 
 
 |       | Main ability      | Description    | Risks                                                           |
 |-------|-------------------|----------------|-----------------------------------------------------------------|
-|..|..|..|..|
+|1|Distribution|..|High|
+|2|Sign-in|..|High|
+|3|Sign-up|..|High|
+|4|Activation mail|..|High|
+|5|Erase profile (admin)|..|High|
+|6|Forgot password|..|Medium|
+|7|Change password|..|Medium|
+|8|Watch profile|..|Medium|
+|9|Edit profile (user)|..|Medium|
+|10|Upload files|..| Medium |
+|11|Activation button|..| Low |
+|12|Erase fields|..| Low |
+|13|Erase profile (user)|..|Low|
+|14|Delete files|..|Low|
+|15|Statistics|..|Low|
 
 
 
