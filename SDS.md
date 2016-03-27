@@ -25,8 +25,8 @@ In this document you will find several diagrams: Deployment diagram, CRC Cards, 
 |-------|-------------------|----------------|-----------------------------------------------------------------|
 |1|Distribution|Using distributing platforms such as Microsoft Azure. This is the platform that we will use during the development, it can be a different one than what the organization will want in the future. |High|
 |2|Sign-up|New users can sign up to the service using their e-mail. They will provide e-mail address, their name and a password they choose. In addition, the user will have to agree to terms of service. |High|
-|3|Sign-in|User can sign in to their profile using their mail and the password they have chosen during the sign up session|High|
-|4|Activation mail|While signing up to the system, an activation e-mail is being sent to the provided e-mail address, for confirming and activating the account.|High|
+|3|Sign-in|User can sign in to their profile using their e-mail and the password they have chosen during the sign up session|High|
+|4|Activation e-mail|While signing up to the system, an activation e-mail is being sent to the provided e-mail address, for confirming and activating the account.|High|
 |5|Erase profile (admin)|An admin can erase the profile according to the organisation policy, or if there is a proof that the user has broke terms of use.|High|
 |6|Upload files|User can upload files such as CV, recommendations etc. We must make sure that there are several types of files that can be uploaded, in addition to a virus check. There's also a size limit for uploading. | High |
 |7|Change password|User can change the password if he wants.|Medium|
