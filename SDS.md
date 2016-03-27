@@ -1,8 +1,8 @@
 # SDS - Software Design Specification
 
-## Introduction Document Goals
+## Main Product Features & Capabilities
 
-### Main Product Features & Capabilities
+### Introduction Document Goals
 
 ## Related Documentation
 * User manual
@@ -21,9 +21,9 @@
 * [Sequence Diagram for Sign-in] (https://github.com/moria0525/MadeinJLM-students/blob/master/UML-s/SignInSequence.jpg?raw=true | Sequence Diagram for Sign-in )
 * [Sequence Diagram for Sign-up] (https://github.com/moria0525/MadeinJLM-students/blob/master/UML-s/SignUp%20Sequence.jpg?raw=true | Sequence Diagram for Sign-up )
 
-### Persistence
+## Persistence
 
-### Non-functional Requirements
+## Non-functional Requirements
 
 ## Risk Management
 |       | Risk                  | Severity   |Probability | Response                                                           |
@@ -43,12 +43,12 @@ Legend:
 * Severity from 1 (low) to 3 (high).
 * Probability from 1 (low) to 3 (high).
 
-### Initial Test Plan (optional)
+## Initial Test Plan (optional)
 
 
 
 
-#record of communication with client
+###record of communication with client
 
 [Summary Meeting Client # 1](https://github.com/moria0525/MadeinJLM-students/blob/master/docs/meeting%20with%20client%201.pdf)
 
