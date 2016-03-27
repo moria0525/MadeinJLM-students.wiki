@@ -14,7 +14,7 @@ The goal of design page are:
 * Realizing preparation clearly code
 * Focus on the developments we should think about in advance, before we start coding.
 
-
+In this document you will find several diagrams: Deployment 
 
 ### Introduction Document Goals
 
