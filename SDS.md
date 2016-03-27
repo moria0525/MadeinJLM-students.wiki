@@ -4,7 +4,7 @@
 
 ### Introduction Document Goals
 
-## Related Documentation
+### Related Documentation
 * User manual
 * SDS Review summary
 
