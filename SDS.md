@@ -3,7 +3,7 @@
 ## 1. Main Product Features & Capabilities
 According to the use cases and the user stories we described on the SRS page before, we'll build a guideline scheme for our project.
 
-This Document will describe our patterns of system architecture.
+This Document will describe the system architecture.
 
 The goal of design page are:
 
