@@ -27,7 +27,7 @@ This is initial features of the application:
 |   2   |Lack of time and waste | 3 |2| Working with a schedule and monitoring the work time|
 |   3   |Customer requirements unclear | 3 | 2 | Setting a meeting with the customer in the beginning of the project and during work sessions |
 |   4   |Developing the wrong software functions|2|3|Mission analysis, Organisation surveys                     |
-|   5   |Customer decided that is no longer interested in the project|Medium|1|Trying to explain the customer that the requirements are need to be on a long-term and that this software should service them for any years|
+|   5   |Customer decided that is no longer interested in the project|2|1|Trying to explain the customer that the requirements are need to be on a long-term and that this software should service them for any years|
 |   6   |Employment Law's|3|2|Understanding the law and to compose a "Terms of service" document that the users will sign during signing up |
 |   7   |Exposure of personal information|3|3|Taking the necessary precautions during developing the software|
 |   8   |Lack of development tools |3|2|Before the the iterations begins, make sure that the desired tools exists and is updated to the latest versions|
