@@ -28,11 +28,11 @@ In this document you will find several diagrams: Deployment diagram, CRC Cards, 
 |3|Sign-in|User can sign in to their profile using their mail and the password they have chosen during the sign up session|High|
 |4|Activation mail|While signing up to the system, an activation e-mail is being sent to the provided e-mail address, for confirming and activating the account.|High|
 |5|Erase profile (admin)|An admin can erase the profile according to the organisation policy, or if there is a proof that the user has broke terms of use.|High|
-|6|Forgot password|User can get his password back if he forgot it.|Medium|
+|6|Upload files|User can upload files such as CV, recommendations etc. We must make sure that there are several types of files that can be uploaded, in addition to a virus check. There's also a size limit for uploading. | High |
 |7|Change password|User can change the password if he wants.|Medium|
 |8|Watch profile|User can Watch his profile|Medium|
 |9|Edit profile (user)|User can edit his profile, add fields|Medium|
-|10|Upload files|User can upload files such as CV, recommendations etc. | Medium |
+|10|Forgot password|User can get his password back if he forgot it.|Medium|
 |11|Activation button|The activation button tells the companies if the user is currently looking for a job| Low |
 |12|Erase fields|User can erase fields.| Low |
 |13|Erase profile (user)|User can erase himself from the system.|Low|
