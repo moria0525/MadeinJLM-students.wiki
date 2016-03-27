@@ -33,11 +33,12 @@ In this document you will find several diagrams: Deployment diagram, CRC Cards, 
 |8|Watch profile|User can Watch his profile|Medium|
 |9|Edit profile (user)|User can edit his profile, add fields|Medium|
 |10|Forgot password|User can get his password back if he forgot it.|Medium|
-|11|Activation button|The activation button tells the companies if the user is currently looking for a job| Low |
-|12|Erase fields|User can erase fields.| Low |
-|13|Erase profile (user)|User can erase himself from the system.|Low|
-|14|Delete files|User can delete files that he uploaded.|Low|
-|15|Statistics|The system will provide statistics such as how much viewers for a profile, how much user found a job using the system.|Low|
+|11|Connection to madeinJLM-Company|Syncoronization with the client side.|Medium|
+|12|Activation button|The activation button tells the companies if the user is currently looking for a job| Low |
+|13|Erase fields|User can erase fields.| Low |
+|14|Erase profile (user)|User can erase himself from the system.|Low|
+|15|Delete files|User can delete files that he uploaded.|Low|
+|16|Statistics|The system will provide statistics such as how much viewers for a profile, how much user found a job using the system.|Low|
 
 
 
