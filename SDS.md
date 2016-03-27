@@ -37,6 +37,8 @@
 * The organization was based server Linux with WHM and Cpanel.
 * The database should be quick.
 * a simple interface that can be understood quickly.
+* The system will work with MySQL database.
+* The system will require the user when registering to agree the terms of use of the organization.
 
 
 
@@ -63,5 +65,4 @@ Legend:
 
 
 </br>
-
 
