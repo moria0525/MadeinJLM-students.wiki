@@ -5,6 +5,8 @@ According to the use cases and the user stories we described on the SRS page bef
 
 This Document will describe the system architecture.
 
+### Introduction Document Goals
+
 The goal of design page are:
 
 * Preparation for the realization of our software.
@@ -18,7 +20,7 @@ In this document you will find several diagrams: Deployment diagram, CRC Cards, 
 
 
 
-### Introduction Document Goals
+
 
 ### Related Documentation
 * SDS Review summary
