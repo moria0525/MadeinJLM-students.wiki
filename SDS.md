@@ -1,11 +1,12 @@
 # SDS - Software Design Specification
 
 ## 1. Main Product Features & Capabilities
+
+### Introduction Document Goals
+
 According to the use cases and the user stories we described on the SRS page before, we'll build a guideline scheme for our project.
 
 This Document will describe the system architecture.
-
-### Introduction Document Goals
 
 The goal of design page are:
 
