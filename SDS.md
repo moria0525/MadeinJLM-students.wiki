@@ -37,19 +37,22 @@ In this document you will find several diagrams: Deployment diagram, CRC Cards, 
 
 <img src="https://github.com/moria0525/MadeinJLM-students/blob/e7273530fa638417b261b988190ed7e3523fbbf8/UML-s/deployment%20diagram.png?raw=true">
 
-* CRC Cards:
+* CRC Cards: show the class responsibilities and other classs connection.
 
 <img src="https://github.com/moria0525/MadeinJLM-students/blob/e7273530fa638417b261b988190ed7e3523fbbf8/UML-s/CRC.png?raw=true">
 
-* Class Diagrams:
+* Class Diagrams: represent the object oriented view and classs asssociations of a system.
 
 <img src="https://github.com/moria0525/MadeinJLM-students/blob/e7273530fa638417b261b988190ed7e3523fbbf8/UML-s/SDSUML.jpg?raw=true">
 
-### Behaviour : Sequence Diagrams
-
+### Behaviour 
+#####Sequence Diagrams : visualize the sequence of calls in sign in/sign up in our system.
 * Sequence Diagram for Sign-in:
- <img src="https://github.com/moria0525/MadeinJLM-students/blob/master/UML-s/SignInSequence.jpg?raw=true">
+
+<img src="https://github.com/moria0525/MadeinJLM-students/blob/master/UML-s/SignInSequence.jpg?raw=true">
+
 * Sequence Diagram for Sign-up:
+
 <img src="https://github.com/moria0525/MadeinJLM-students/blob/master/UML-s/SignUp%20Sequence.jpg?raw=true">
 
 ## 3. Persistence
