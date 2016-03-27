@@ -51,10 +51,12 @@ Legend:
 * Severity from 1 (low) to 3 (high).
 * Probability from 1 (low) to 3 (high).
 
-## [5. User Manual](https://github.com/moria0525/MadeinJLM-students/wiki/User-Manual)
+## [6. User Manual](https://github.com/moria0525/MadeinJLM-students/wiki/User-Manual)
 
-## 6. Initial Test Plan (optional)
+## 7. Initial Test Plan (optional)
 
+
+</br>
 
 
 
