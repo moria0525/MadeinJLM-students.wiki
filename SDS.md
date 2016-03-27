@@ -24,7 +24,7 @@ In this document you will find several diagrams: Deployment
 
 ## 2. UML Modeling
 
-* Deployment Diagrams:
+* Deployment Diagram: Description of visualize the topology of the hardware and devices of system where the software components are deployed.
 
 <img src="https://github.com/moria0525/MadeinJLM-students/blob/e7273530fa638417b261b988190ed7e3523fbbf8/UML-s/deployment%20diagram.png?raw=true">
 
