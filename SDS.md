@@ -10,7 +10,8 @@
 
 ## UML Modeling
 
-* [Deployment Diagrams] (https://github.com/moria0525/MadeinJLM-students/blob/e7273530fa638417b261b988190ed7e3523fbbf8/UML-s/deployment%20diagram.png?raw=true | Deployment Diagrams) 
+* Deployment Diagrams:
+<img src="https://github.com/moria0525/MadeinJLM-students/blob/e7273530fa638417b261b988190ed7e3523fbbf8/UML-s/deployment%20diagram.png?raw=true">
 
 * [CRC Cards ] (https://github.com/moria0525/MadeinJLM-students/blob/e7273530fa638417b261b988190ed7e3523fbbf8/UML-s/CRC.png?raw=true | CRC Cards)
 
