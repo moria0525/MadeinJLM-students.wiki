@@ -3,6 +3,7 @@
     * [[Project Inception and Planing]]     
     * [SRS - Software Requirements Specification](SRS)
     * [SDS - Software Design Specification](SDS)
+* Manuals:
     * [[User manual]]
     * [[Developers Manual]]
 * [[Team]]
