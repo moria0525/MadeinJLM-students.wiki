@@ -1,9 +1,17 @@
 # User Manual Page
-(Temporary)
+### About the App
+MadeinJLM Jobs is a web application that offers students to open an online interactive CV profile that include all the relevant information about them for finding Hi-Tech job in Jerusalem.
+Hi-Tech companies in Jerusalem will have access to view the students profile and contact them.
+
+### Install
+MadeinJLM Jobs is a web application so there is no need to install anything.
+
 ### How to work with the app?
 * Sign-up
-* Sign-up
-* Change profile
+* Sign-in
+* ForgotPassword
+* View and Change profile
+* Change password
 
-### Technical Support
+### Technical Support and bugs
 * For technical support please contact the [team](https://github.com/moria0525/MadeinJLM-students/wiki/Team)
