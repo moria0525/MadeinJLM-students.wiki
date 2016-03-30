@@ -4,6 +4,7 @@
     * [SRS - Software Requirements Specification](SRS)
     * [SDS - Software Design Specification](SDS)
     * [[User manual]]
+    * [[Developers Manual]]
 * [[Team]]
 * Others:
     * Course [Schedule](http://jce-il.github.io/se-class16b/schedule/)
