@@ -5,11 +5,11 @@ You can find and download in the code [page](https://github.com/moria0525/Madein
 
 ###Project code
 The code is managed on 'github', and written the following languages:
-*HTML
-*Angular
-*CSS
-*JS
-*PHP
+* HTML
+* Angular
+* CSS
+* JS
+* PHP
 
 ###License
 This code is open-source, under the copy-rights "Azrieli - Jerusalem Collage of Engineering".
@@ -19,4 +19,4 @@ This code is open-source, under the copy-rights "Azrieli - Jerusalem Collage of 
 ###Checking
 
 ###Bugs
-*For bugs support please contact the [team](https://github.com/moria0525/MadeinJLM-students/wiki/Team)
+* For bugs support please contact the [team](https://github.com/moria0525/MadeinJLM-students/wiki/Team)
