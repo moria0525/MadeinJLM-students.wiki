@@ -2,4 +2,4 @@
 
 ## Version Control
 
-##[User-Manual(https://github.com/moria0525/MadeinJLM-students/wiki/User-Manual)
+##[User-Manual](https://github.com/moria0525/MadeinJLM-students/wiki/User-Manual)
