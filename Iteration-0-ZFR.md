@@ -1,7 +1,41 @@
-## [Product Backlog](https://github.com/moria0525/MadeinJLM-students/labels/0%20-%20Backlog)
+##Assignment
 
-## Version Control
+This document describes how to develop which is required to continue the project.
+Zero Feature Release - Focuses on the administrative organization and infrastructure without product supply.
+iteration 0 - ZFR contain:
+- List of User Stories sorted by customer needs and divided by rounds.
+- Exploring the necessary development tools:
+  a. Display Prototype
+  b. Start using the version control system
+  c. Preliminary documentation
+- The first round design method Scram.  
 
-##[User-Manual](https://github.com/moria0525/MadeinJLM-students/wiki/User-Manual)
 
-##[Developers Manual](https://github.com/moria0525/MadeinJLM-students/wiki/Developers-Manual)
+####Product Backlog
+Table of Properties associated with, would be preferred and appreciated
+Resources to this list are mostly user stories
+we insert the properties in Task github
+- [Product Backlog] (https://github.com/moria0525/MadeinJLM-students/labels/0%20-%20Backlog)
+
+Visual panel that will help see the status of tasks while working on there
+Use cases and user stories, as well as infrastructure and required preparations currently known
+- [TB] (https://huboard.com/moria0525/MadeinJLM-students/#/milestones)
+
+####Version Control
+
+####User Manual && Developers-Manual
+- [User Manual] (https://github.com/moria0525/MadeinJLM-students/wiki/User-Manual) 
+- [Developers-Manual] (https://github.com/moria0525/MadeinJLM-students/wiki/Developers-Manual)
+
+####Next iter - ZFR
+- [Huboard\iter1- ZFR] (https://huboard.com/moria0525/MadeinJLM-students/#/milestones?milestone=%5B%22Iteration1%20-%20MVP%22%5D)
+- [Issues\iter1- ZFR] (https://github.com/moria0525/MadeinJLM-students/milestones/Iteration1%20-%20MVP)
+
+####Prototype
+- [prototype version] (http://mockup-jlm.azurewebsites.net/mockup/#/)
+
+
+
+
+
+
