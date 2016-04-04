@@ -1,4 +1,5 @@
 ##Iteration goals:
+****Change it!!!!****
 In this iteration we will give the client the first touch with the future app.
 Here the client can see the screens and some of the functionality of the first features, and the most important. We will be able to press buttons an creating a profile.
 
