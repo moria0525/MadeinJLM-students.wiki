@@ -1,4 +1,4 @@
-##Assignment
+##Iteration Goal:
 
 This document describes how to develop which is required to continue the project.
 Zero Feature Release - Focuses on the administrative organization and infrastructure without product supply.
