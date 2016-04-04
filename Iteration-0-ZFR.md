@@ -27,9 +27,10 @@ Use cases and user stories, as well as infrastructure and required preparations 
 - [User Manual] (https://github.com/moria0525/MadeinJLM-students/wiki/User-Manual) 
 - [Developers-Manual] (https://github.com/moria0525/MadeinJLM-students/wiki/Developers-Manual)
 
-####Next iter - ZFR
-- [Huboard\iter1- ZFR] (https://huboard.com/moria0525/MadeinJLM-students/#/milestones?milestone=%5B%22Iteration1%20-%20MVP%22%5D)
-- [Issues\iter1- ZFR] (https://github.com/moria0525/MadeinJLM-students/milestones/Iteration1%20-%20MVP)
+####Next iter
+- [Iteration 1 MVP page](https://github.com/moria0525/MadeinJLM-students/wiki/Iteration-1-MVP)
+- [Huboard\iteration 1-] (https://huboard.com/moria0525/MadeinJLM-students/#/milestones?milestone=%5B%22Iteration1%20-%20MVP%22%5D)
+- [Issues\iteration 1] (https://github.com/moria0525/MadeinJLM-students/milestones/Iteration1%20-%20MVP)
 
 ####Prototype
 - [prototype version] (http://mockup-jlm.azurewebsites.net/mockup/#/)
