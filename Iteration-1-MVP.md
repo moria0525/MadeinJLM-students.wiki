@@ -8,7 +8,12 @@ Team
 
 #Issue Management:
 [Issue Board](https://huboard.com/moria0525/MadeinJLM-students/)
+
 [Iteration 1 Issues](https://github.com/moria0525/MadeinJLM-students/milestones/Iteration1%20-%20MVP)
+
+##Tests:
+Tests will be held by team and client.
+Various browsers.
 
 ##Points Summary:
 
