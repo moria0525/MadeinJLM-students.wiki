@@ -7,7 +7,6 @@ Master SCRUM
 Team
 
 #Issue Management:
-[![mathdown HuBoard](https://img.shields.io/github/issues-raw/)](https://huboard.com/moria0525/MadeinJLM-students/)
 [Issue Board](https://huboard.com/moria0525/MadeinJLM-students/)
 
 [Iteration 1 Issues](https://github.com/moria0525/MadeinJLM-students/milestones/Iteration1%20-%20MVP)
