@@ -33,7 +33,7 @@ Use cases and user stories, as well as infrastructure and required preparations 
 - [Issues\iteration 1] (https://github.com/moria0525/MadeinJLM-students/milestones/Iteration1%20-%20MVP)
 
 ####Prototype
-- [prototype version] (http://www.baraktech.co.il/#/)
+- [prototype version] (http://job.madeinjlm.org/)
 - [code] (https://github.com/moria0525/MadeinJLM-students/tree/master/mockup)
 
 
