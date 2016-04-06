@@ -30,10 +30,12 @@ Total: 73 points
 Under Construction
 
 ##Client connections:
+- Will be updated during Iteration.
+- An appointment set to week 2
 
 ##Iteration Summary:
-Will be updated during Iteration.
-An appointment set to week 2
+- At the end of Iteration
+- Slide
 
 ##Next Iteration:
 [[Iteration 2]]
