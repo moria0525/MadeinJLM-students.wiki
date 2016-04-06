@@ -32,5 +32,8 @@ Under Construction
 ##Client connections:
 
 ##Iteration Summary:
+Will be updated during Iteration.
+An appointment set to week 2
 
 ##Next Iteration:
+[[Iteration 2]]
