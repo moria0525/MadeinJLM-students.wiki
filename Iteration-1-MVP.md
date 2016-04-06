@@ -22,7 +22,7 @@ Various browsers.
 * Change password - 8 points
 * Forgot password - 8 points
 * Sign up - 13 points
-* Login - 13 points
+* Login - 13 points <br>
 Total: 73 points
 
 ##Links
