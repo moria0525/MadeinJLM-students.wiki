@@ -28,10 +28,13 @@ Will be take during the iteration while writing and coding.
 Points summary: total 62 points.
 
 ##Links
-Under Construction
+Under Constructions.
 
 ##Client connections:
+At least one meeting will be held during the iteration.
 
 ##Iteration Summary:
+Will be taken in the end of the iteration.
 
 ##Next Iteration:
+Iteration 3
