@@ -20,3 +20,5 @@
 
 
 [Summary Meeting Client # 4](https://github.com/moria0525/MadeinJLM-students/blob/master/docs/meeting%20with%20client%204.pdf)
+
+[Mail from nir, ux designer](https://github.com/moria0525/MadeinJLM-students/blob/master/docs/mail%20from%20ux.pdf)
