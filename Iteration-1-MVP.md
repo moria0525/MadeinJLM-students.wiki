@@ -42,7 +42,7 @@ For now, a user can do:
 - There are regularly meetings taking place, you can see them [here](https://github.com/moria0525/MadeinJLM-students/wiki/SRS#record-of-communication-with-client)
 
 ##Iteration Summary:
-- Slide:
+- Demonstration:
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/dPSWcYhNz_M/0.jpg)](https://www.youtube.com/watch?v=dPSWcYhNz_M)
 
 - As a summary, we can say that this iteration deals with the screens and the main actions to be taken by the user: register and dealing with passwords. It generated the skeleton of the web-app that from iteration 2 will be more more functional and meaningful.
