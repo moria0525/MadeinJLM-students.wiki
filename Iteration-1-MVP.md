@@ -10,6 +10,9 @@ Master SCRUM, Team
 
 [Iteration 1 Issues](https://github.com/moria0525/MadeinJLM-students/milestones/Iteration1%20-%20MVP)
 
+Issues after Iteration 1 MVP:
+<img src="https://github.com/moria0525/MadeinJLM-students/blob/a7193e253ac09c849600b8381ccf827163d16642/docs/issues%20after%20MVP.png">
+
 ##Tests:
 Tests will be held by team and client.
 Various browsers.
