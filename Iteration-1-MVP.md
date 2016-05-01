@@ -49,6 +49,7 @@ For now, a user can do:
 - We have worked together and separately on each mission we got.
 - For now, the product is growing nice and slowly, as much as good things come along. In the regularly meetings with the client, he is very pleased with our work, the way it looks, functions, and they way we work.
 - We just got know the way of work in git, and we still need to work better with the git commits and merging works, we had little problems during the iteration which were solved locally by ourselves and by the help of Itamar Sharify.
+- 
 - Until now we have finished 60 points out of the total of . The project is expected for be finish on time, for now. No expectations of delay for now, all risks are being taking in an account.
 - Team works very well together, has a whatsapp group, where all the members are always being connected and updated
 
