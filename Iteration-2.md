@@ -1,5 +1,4 @@
 ##Iteration goals:
-****Change it!!!!****
 The main goal of this iteration is to develop the profile, and build the basis for the data base for all the options the user will use: skills, colleges, degrees etc. The profile page will be improved and designed as the user logs-in his user, and Things should be more nice and good-looking. The main work the user will see is the profile page. But from behind - a lot of work for founding the basis of the data base, which the company team will also use.
 
 ##Roles:
@@ -25,9 +24,8 @@ Will be take during the iteration while writing and coding.
 * Saving data in class Student - 5 points.
 * Activation mail - 2 points.
 * General DB handling - 8 points.
-* Upload profile picture - 8 points. </br>
+* Upload profile picture - 8 points. <br>
 Points summary: total 62 points.
-
 
 ##Links
 Under Construction
