@@ -8,7 +8,7 @@ Master SCRUM, Team
 #Issue Management:
 [Issue Board](https://huboard.com/moria0525/MadeinJLM-students/)
 
-[Iteration 1 Issues](https://github.com/moria0525/MadeinJLM-students/milestones/Iteration1%20-%20MVP)
+[Iteration 1 Issues](https://github.com/moria0525/MadeinJLM-students/issues?q=milestone%3A%22Iteration1+-+MVP%22+is%3Aclosed)
 
 Issues after Iteration 1 MVP:
 <img src="https://github.com/moria0525/MadeinJLM-students/blob/a7193e253ac09c849600b8381ccf827163d16642/docs/issues%20after%20MVP.png">
