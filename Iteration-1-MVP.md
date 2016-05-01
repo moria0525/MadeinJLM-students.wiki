@@ -36,6 +36,7 @@ For now, a user can do:
 
 ##Links
 [UML modeling](https://github.com/moria0525/MadeinJLM-students/wiki/SDS#2-uml-modeling)
+[Wanted behaviour](https://github.com/moria0525/MadeinJLM-students/wiki/SDS#behaviour)
 
 ##Client connections:
 - There are regularly meetings taking place, you can see them here:
