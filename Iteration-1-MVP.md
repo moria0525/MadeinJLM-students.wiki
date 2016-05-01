@@ -48,7 +48,7 @@ For now, a user can do:
 - This iteration is the first one, and it's actually the first time the team works on actual codes. We all have learned new things and how this whole deal works. One of the biggest issues were to get to know each other's weaknesses, and to help one another getting through each other's missions.
 - We have worked together and separately on each mission we got.
 - For now, the product is growing nice and slowly, as much as good things come along. In the regularly meetings with the client, he is very pleased with our work, the way it looks, functions, and they way we work.
-### To improve:
+###To improve:
 - We just got know the way of work in git, and we still need to work better with the git commits and merging works, we had little problems during the iteration which were solved locally by ourselves and by the help of Itamar Sharify.
 - There should be more meetings and more connection with the company team.
 
