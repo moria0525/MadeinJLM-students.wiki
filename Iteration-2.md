@@ -1,7 +1,6 @@
 ##Iteration goals:
 ****Change it!!!!****
-In this iteration we will give the client the first touch with the future app.
-Here the client can see the screens and some of the functionality of the first features, and the most important. We will be able to press buttons an creating a profile.
+The main goal of this iteration is to develop the profile, and build the basis for the data base for all the options the user will use: skills, colleges, degrees etc. The profile page will be improved and designed as the user logs-in his user, and Things should be more nice and good-looking. The main work the user will see is the profile page. But from behind - a lot of work for founding the basis of the data base, which the company team will also use.
 
 ##Roles:
 Master SCRUM
@@ -13,8 +12,12 @@ Team
 [Iteration 2 Issues](https://github.com/moria0525/MadeinJLM-students/milestones/Iteration2)
 
 ##Tests:
+Will be take during the iteration while writing and coding.
 
 ##Points Summary:
+Data build - programming languages - 3 points.
+Data build - programming languages - 3 points.
+
 
 ##Links
 Under Construction
