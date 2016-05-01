@@ -26,16 +26,30 @@ Various browsers.
 * Login - 13 points <br>
 Total: 60 points
 
+##MVP
+As you can see in the live application - the screens that are ready are the register screen that includes sign-in and sign up. Also includes a forgot password feature. Second screen is the Profile - this screen is very simple and initial, and is expected to be developed in the next iteration. There are the forget password and the change password screens.
+For now, a user can do:
+* Sign-up as a new user with an e-mail and get an activation mail.
+* sign-in with e-mail and password.
+* Reset password using "Forgot password".
+* Change password.
+
 ##Links
-[Meeting with client](https://github.com/moria0525/MadeinJLM-students/wiki/SRS#record-of-communication-with-client)
+
 
 ##Client connections:
-- Will be updated during Iteration.
-- An appointment set to week 2
+- There are regularly meetings taking place, you can see them here:
+[Meeting with client](https://github.com/moria0525/MadeinJLM-students/wiki/SRS#record-of-communication-with-client)
 
 ##Iteration Summary:
-- At the end of Iteration
 - Slide
+- As a summary, we can say that this iteration deals with the screens and the main actions to be taken by the user: register and dealing with passwords. It generated the skeleton of the web-app that from iteration 2 will be more more functional and meaningful.
+- This iteration is the first one, and it's actually the first time the team works on actual codes. We all have learned new things and how this whole deal works. One of the biggest issues were to get to know each other's weaknesses, and to help one another getting through each other's missions.
+- We have worked together and separately on each mission we got.
+- For now, the product is growing nice and slowly, as much as good things come along. In the regularly meetings with the client, he is very pleased with our work, the way it looks, functions, and they way we work.
+- We just got know the way of work in git, and we still need to work better with the git commits and merging works, we had little problems during the iteration which were solved locally by ourselves and by the help of Itamar Sharify.
+- Until now we have finished 60 points out of the total of . The project is expected for be finish on time, for now. No expectations of delay for now, all risks are being taking in an account.
+- Team works very well together, has a whatsapp group, where all the members are always being connected and updated
 
 ##Next Iteration:
 [[Iteration 2]]
