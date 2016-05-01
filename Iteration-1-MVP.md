@@ -39,8 +39,7 @@ For now, a user can do:
 [Wanted behaviour](https://github.com/moria0525/MadeinJLM-students/wiki/SDS#behaviour)
 
 ##Client connections:
-- There are regularly meetings taking place, you can see them here:
-[Meeting with client](https://github.com/moria0525/MadeinJLM-students/wiki/SRS#record-of-communication-with-client)
+- There are regularly meetings taking place, you can see them [here](https://github.com/moria0525/MadeinJLM-students/wiki/SRS#record-of-communication-with-client)
 
 ##Iteration Summary:
 - Slide
