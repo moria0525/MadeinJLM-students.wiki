@@ -35,7 +35,7 @@ For now, a user can do:
 * Change password.
 
 ##Links
-[UML modeling](https://github.com/moria0525/MadeinJLM-students/wiki/SDS#2-uml-modeling)
+[UML modeling](https://github.com/moria0525/MadeinJLM-students/wiki/SDS#2-uml-modeling) <br>
 [Wanted behaviour](https://github.com/moria0525/MadeinJLM-students/wiki/SDS#behaviour)
 
 ##Client connections:
