@@ -35,7 +35,7 @@ For now, a user can do:
 * Change password.
 
 ##Links
-
+[UML modeling](https://github.com/moria0525/MadeinJLM-students/wiki/SDS#2-uml-modeling)
 
 ##Client connections:
 - There are regularly meetings taking place, you can see them here:
