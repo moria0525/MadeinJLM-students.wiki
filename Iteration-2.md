@@ -15,8 +15,18 @@ Team
 Will be take during the iteration while writing and coding.
 
 ##Points Summary:
-Data build - programming languages - 3 points.
-Data build - programming languages - 3 points.
+*Data build - programming languages - 3 points.
+*Data build - skills - 3 points.
+*Data build - degrees - 3 points.
+*Data build - colleges - 3 points.
+*Uploading files class - 13 points.
+*Profile editing - 8 points.
+*Change activation status - 5 points.
+*Saving data in class Student - 5 points.
+*Activation mail - 2 points.
+*General DB handling - 8 points.
+*Upload profile picture - 8 points.
+Points summary: total 62 points.
 
 
 ##Links
