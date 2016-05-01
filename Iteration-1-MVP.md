@@ -44,6 +44,8 @@ For now, a user can do:
 ##Iteration Summary:
 - [Slide]
 (https://drive.google.com/file/d/0B5QQX3qvUdJxOFFGbFd5RUJNaWc/view?usp=sharing)
+
+<iframe width="560" height="315" src="https://youtu.be/dPSWcYhNz_M" frameborder="0" allowfullscreen></iframe>
 - As a summary, we can say that this iteration deals with the screens and the main actions to be taken by the user: register and dealing with passwords. It generated the skeleton of the web-app that from iteration 2 will be more more functional and meaningful.
 - This iteration is the first one, and it's actually the first time the team works on actual codes. We all have learned new things and how this whole deal works. One of the biggest issues were to get to know each other's weaknesses, and to help one another getting through each other's missions.
 - We have worked together and separately on each mission we got.
