@@ -24,7 +24,7 @@ Various browsers.
 Total: 60 points
 
 ##Links
-Under Construction
+[Meeting with client](https://github.com/moria0525/MadeinJLM-students/wiki/SRS#record-of-communication-with-client)
 
 ##Client connections:
 - Will be updated during Iteration.
