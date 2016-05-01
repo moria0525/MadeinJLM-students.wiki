@@ -25,7 +25,7 @@ Will be take during the iteration while writing and coding.
 * Saving data in class Student - 5 points.
 * Activation mail - 2 points.
 * General DB handling - 8 points.
-* Upload profile picture - 8 points.
+* Upload profile picture - 8 points.</br>
 Points summary: total 62 points.
 
 
