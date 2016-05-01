@@ -16,14 +16,12 @@ Various browsers.
 
 ##Points Summary:
 * Terms of use - 5 points
-* Profile editing - 8 points
 * Student class - 13 points
-* Change activation status - 5 points
 * Change password - 8 points
 * Forgot password - 8 points
 * Sign up - 13 points
 * Login - 13 points <br>
-Total: 73 points
+Total: 60 points
 
 ##Links
 Under Construction
