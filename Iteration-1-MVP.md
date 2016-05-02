@@ -7,7 +7,7 @@ Here the client can see the screens and some of the functionality of the first f
 * Sign-in
 * Forgot password
 * Forgot password (semi-use-cases)
-* Sign-out
+* Sign-out <br>
 You can see the full use-cases list in our [SRS](https://github.com/moria0525/MadeinJLM-students/blob/master/docs/se-srs-madeinJLMstudents-V1.1.pdf) page 3. 
 
 ##Roles:
