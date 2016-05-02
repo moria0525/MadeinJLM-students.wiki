@@ -1,6 +1,12 @@
 ##Iteration goals:
 The main goal of this iteration is to develop the profile, and build the basis for the data base for all the options the user will use: skills, colleges, degrees etc. The profile page will be improved and designed as the user logs-in his user, and Things should be more nice and good-looking. The main work the user will see is the profile page. But from behind - a lot of work for founding the basis of the data base, which the company team will also use.
 
+###Use cases:
+Among the work "behind the scene" as was mentioned, those use cases will be handled:
+* Activation
+* Profile semi-uses-cases
+You can see the full list of our use-cases in our [SRS](https://github.com/moria0525/MadeinJLM-students/blob/master/docs/se-srs-madeinJLMstudents-V1.1.pdf) page 3.
+
 ##Roles:
 Master SCRUM
 Team
