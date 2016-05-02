@@ -2,6 +2,14 @@
 In this iteration we will give the client the first touch with the future app.
 Here the client can see the screens and some of the functionality of the first features, and the most important. We will be able to press buttons an creating a profile.
 
+###use cases:
+* Sign-up
+* Sign-in
+* Forgot password
+* Forgot password (semi-use-cases)
+* Sign-out
+You can see the full use-cases list in our [SRS](https://github.com/moria0525/MadeinJLM-students/blob/master/docs/se-srs-madeinJLMstudents-V1.1.pdf) page 3. 
+
 ##Roles:
 Master SCRUM, Team
 
