@@ -11,6 +11,10 @@ Here the client can see the screens and some of the functionality of the first f
 
 You can see the full use-cases list in our [SRS](https://github.com/moria0525/MadeinJLM-students/blob/master/docs/se-srs-madeinJLMstudents-V1.1.pdf) page 3. 
 
+###Retroprespective: goals and results.
+* All goals were achieved.
+* All the features we have planned were written: login, password and sign out.
+
 ##Roles:
 Master SCRUM, Team
 
