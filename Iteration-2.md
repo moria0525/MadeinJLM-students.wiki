@@ -17,6 +17,11 @@ Team
 
 [Iteration 2 Issues](https://github.com/moria0525/MadeinJLM-students/milestones/Iteration2)
 
+Issues before Iteration 2 : 
+
+<img src="https://github.com/moria0525/MadeinJLM-students/blob/master/docs/issues%20before%20itration2.png">
+
+
 ##Tests:
 Will be take during the iteration while writing and coding.
 
