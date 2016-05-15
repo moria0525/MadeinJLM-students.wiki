@@ -46,10 +46,11 @@ Points summary: total 62 points.
 Under Constructions.
 
 ##Client connections:
-At least one meeting will be held during the iteration.
+There are regularly meetings taking place, you can see them [here](https://github.com/moria0525/MadeinJLM-students/wiki/SRS#record-of-communication-with-client)
 
 ##Iteration Summary:
-Will be taken in the end of the iteration.
+- Demonstration: <br>Click the picture<br>
+[![Demonstration](https://img.youtube.com/vi/l5naBH8PvWQ/0.jpg)](https://www.youtube.com/watch?v=l5naBH8PvWQ)
 
 ##Next Iteration:
 Iteration 3
