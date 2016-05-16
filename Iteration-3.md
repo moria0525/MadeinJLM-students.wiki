@@ -1,5 +1,5 @@
 ##Iteration goals:
-The main goal of this iteration is to 
+The main goal of this iteration is to develop the profile fields - adding and editing, and to give the feeling of a real acting application, that holds data-base and connected. Plus, we will deal with the statistics for how many viewers, why a students is de-activating etc. 
 
 ###Use cases:
 Among the work "behind the scene" as was mentioned, those use cases will be handled:
