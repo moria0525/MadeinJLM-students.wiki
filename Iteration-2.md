@@ -53,7 +53,8 @@ Points summary: total 62 points.
 
 
 ##Links
-Under Constructions.
+[UML modeling](https://github.com/moria0525/MadeinJLM-students/wiki/SDS#2-uml-modeling) <br>
+[Wanted behaviour](https://github.com/moria0525/MadeinJLM-students/wiki/SDS#behaviour) <br>
 
 ##Client connections:
 There are regularly meetings taking place, you can see them [here](https://github.com/moria0525/MadeinJLM-students/wiki/SRS#record-of-communication-with-client)
