@@ -8,6 +8,11 @@ Among the work "behind the scene" as was mentioned, those use cases will be hand
 
 You can see the full list of our use-cases in our [SRS](https://github.com/moria0525/MadeinJLM-students/blob/master/docs/se-srs-madeinJLMstudents-V1.1.pdf) page 3.
 
+###Retro prespective - goals and results:
+* All goals achieved.
+* We had a problem of time - due to Yom haatzma'ut and Yom Hazikaron, and due to Yoad's reserve duty in the middle of Iteration.
+* By all team work, the gaps were filled and the job is done for this iteration.
+
 ##Roles:
 Master SCRUM
 Team
@@ -26,6 +31,7 @@ Issues after Iteration 2:
 <img src="https://github.com/moria0525/MadeinJLM-students/blob/master/docs/issues%20after%20itration%202.PNG">
 
 ##Tests:
+/////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
 Will be take during the iteration while writing and coding.
 
 ##Points Summary:
@@ -41,6 +47,10 @@ Will be take during the iteration while writing and coding.
 * General DB handling - 8 points.
 * Upload profile picture - 8 points. <br>
 Points summary: total 62 points.
+
+##Refactoring
+/////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
 
 ##Links
 Under Constructions.
