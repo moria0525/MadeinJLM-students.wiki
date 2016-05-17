@@ -28,7 +28,11 @@ Issues before Iteration 2 :
 
 Issues during Iteration 2: 
 
-<img src="https://github.com/moria0525/MadeinJLM-students/blob/master/docs/issues%20after%20itration%202.PNG">
+<img src="https://github.com/moria0525/MadeinJLM-students/blob/master/docs/issues%20during%20itration%202.PNG">
+
+Issues after Iteration 2: 
+
+<img src="https://github.com/moria0525/MadeinJLM-students/blob/master/docs/issues%20after%20Itration%202.JPG">
 
 ##Tests:
 Was taken during the iteration while writing and coding.
