@@ -53,6 +53,10 @@ Change Activation-Status button functionality was only to change the user status
 Due to brainstorming our team made with the customer, we decided to exploit the button to learn about the reason why the user wants to un-activate his account. Consequently, when changing the status from Active to Non-Active we added a Pop-Up menu, so the user has to choose the reason why he is Un-Activating his account. The reasons will be saved in DB for future analysis.   
 During development, We had problems with "Change activation status". Problems can be divided to "smells" according the refactoring list:
 
+|       | Smell                  | Description   |Refactoring |   
+|-------|-----------------------|-------------|----|
+|   1   |Lack of Knowledge      | 3 |2| Make a pre-work to check the technical knowledge|
+
 |  |smell|Description|Refactoring|
 |--|-----|-----------|-----------|
 |1 |Large class | app.js file was too large|Another directive file was added| 
