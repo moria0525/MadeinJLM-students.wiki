@@ -56,10 +56,9 @@ During development, We had problems with "Change activation status". Problems ca
 |       | Smell                  | Description               |Refactoring |   
 |-------|------------------------|---------------------------|---------------------------------|
 |   1   |Large class             | app.js file was too large |Another directive file was added |
+|   2   |Uncommunicative Name   | A controller was called "my_controller" at the time, not understanding the purpose later |Changing it to the purpose it fulfils. |
+|   3   |Dead code             | Un-needed controller | Erasing |
 
-|  |smell|Description|Refactoring|
-|--|-----|-----------|-----------|
-|1 |Large class | app.js file was too large|Another directive file was added| 
 
 
 ##Links
