@@ -31,8 +31,7 @@ Issues during Iteration 2:
 <img src="https://github.com/moria0525/MadeinJLM-students/blob/master/docs/issues%20after%20itration%202.PNG">
 
 ##Tests:
-/////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
-Will be take during the iteration while writing and coding.
+Was taken during the iteration while writing and coding.
 
 ##Points Summary:
 * Data build - programming languages - 3 points.
