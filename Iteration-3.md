@@ -37,8 +37,9 @@ Will be take during the iteration while writing and coding.
 * Delete or add "Career portfolio" to Student - 3 points.
 * Delete or add recommendation to Student - 5 points.
 * Delete or add languages to Student - 5 points.
-* Delete or add skills to Student - 5 points. <br>
-Points summary: total 34 points.
+* Delete or add skills to Student - 5 points.
+* Profile development - 8 points. <br>
+Points summary: total 42 points.
 
 ##Lecture materials
 Will be written in the end of Iteration
