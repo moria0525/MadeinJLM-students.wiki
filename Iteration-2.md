@@ -51,6 +51,11 @@ Points summary: total 62 points.
 ##Refactoring
 Change Activation-Status button functionality was only to change the user status in the Data Base from "Looking for a job" to "Not looking for a job" and backwards.
 Due to brainstorming our team made with the customer, we decided to exploit the button to learn about the reason why the user wants to un-activate his account. Consequently, when changing the status from Active to Non-Active we added a Pop-Up menu, so the user has to choose the reason why he is Un-Activating his account. The reasons will be saved in DB for future analysis.   
+During development, We had problems with "Change activation status". Problems can be divided to "smells" according the refactoring list:
+
+|  |smell|Description|Refactoring|
+|--|-----|-----------|-----------|
+|1 |Large class | app.js file was too large|Another directive file was added| 
 
 
 ##Links
