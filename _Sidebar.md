@@ -8,6 +8,7 @@
     * [[Iteration 1 MVP]]
     * [[Iteration 2 BPA]]
     * [[Iteration 3 PES]]
+    * [[Iteration 4 SMF]]
 
 * Manuals:
     * [[User manual]]
