@@ -65,4 +65,4 @@ There are regularly meetings taking place, you can see them [here](https://githu
 - You can add your details and write anything you want in "summary".
 
 ##Next Iteration:
-[[Iteration 4 - SMF]]
+[[Iteration 4 SMF]]
