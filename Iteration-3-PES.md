@@ -33,7 +33,8 @@ Issues during Iteration 3:
 
 Issues after Iteration 3: 
 
-image here
+<img src="https://github.com/moria0525/MadeinJLM-students/blob/master/docs/issues%20after%20Itration%203.JPG">
+
 
 
 
