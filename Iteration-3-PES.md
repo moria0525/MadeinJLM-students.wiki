@@ -10,7 +10,9 @@ Among the work "behind the scene" as was mentioned, those use cases will be hand
 You can see the full list of our use-cases in our [SRS](https://github.com/moria0525/MadeinJLM-students/blob/master/docs/se-srs-madeinJLMstudents-V1.1.pdf) page 3.
 
 ###Retro prespective - goals and results:
-Will be written in the end of iTERATION
+* After new re-evaluation, all goals achieved.
+* One of our team member was out for military service, and had an absence of one week. All the rest of the teams continued working.
+* Some issues were postponed to 4th iteration: dealing with skills, recommendation in profile, due to the complexity of work.
 
 ##Roles:
 Master SCRUM
@@ -52,13 +54,15 @@ Points summary: total 42 points.
 Will be written in the end of Iteration
 
 ##Links
-Under Constructions.
+[UML modeling](https://github.com/moria0525/MadeinJLM-students/wiki/SDS#2-uml-modeling) <br>
+[Wanted behaviour](https://github.com/moria0525/MadeinJLM-students/wiki/SDS#behaviour) <br>
 
 ##Client connections:
 There are regularly meetings taking place, you can see them [here](https://github.com/moria0525/MadeinJLM-students/wiki/SRS#record-of-communication-with-client)
 
 ##Iteration Summary:
-- Demonstration: <br>Click the picture<br>
+- Profile is working.
+- You can add your details and write anything you want in "summary".
 
 ##Next Iteration:
-Iteration 4
+[[Iteration 4 - SMF]]
