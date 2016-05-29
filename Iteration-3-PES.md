@@ -23,11 +23,17 @@ Team
 
 Issues before Iteration 3 : 
 
-Image here
+<img src="https://github.com/moria0525/MadeinJLM-students/blob/master/docs/issues%20after%20Itration%202.JPG">
 
-Issues after Iteration 2: 
+Issues during Iteration 3: 
 
-Image here
+<img src="https://github.com/moria0525/MadeinJLM-students/blob/master/docs/issues%20during%20itration%203.PNG">
+
+Issues after Iteration 3: 
+
+image here
+
+
 
 ##Tests:
 Will be take during the iteration while writing and coding.
