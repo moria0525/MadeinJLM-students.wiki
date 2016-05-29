@@ -50,8 +50,17 @@ Will be take during the iteration while writing and coding.
 * Profile development - 8 points. <br>
 Points summary: total 42 points.
 
-##Lecture materials
-Will be written in the end of Iteration
+
+##Refactoring
+ 
+During development, We had problems with "Change activation status". Problems can be divided to "smells" according the refactoring list:
+
+|       | Smell                  | Description               |Refactoring |   
+|-------|------------------------|---------------------------|---------------------------------|
+|   1   |Duplicated Code             | There are duplicated code in the repo |Another look for finding and deleting duplicated codes |
+|   2   |Uncommunicative Name   | Names in the html page were changed so that users will know what is the meaning |Names were changed |
+|   3   |Dead code             | Un-needed controller | Erasing |
+
 
 ##Links
 [UML modeling](https://github.com/moria0525/MadeinJLM-students/wiki/SDS#2-uml-modeling) <br>
