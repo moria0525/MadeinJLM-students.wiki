@@ -13,6 +13,7 @@ You can see the full list of our use-cases in our [SRS](https://github.com/moria
 * After new re-evaluation, all goals achieved.
 * One of our team member was out for military service, and had an absence of one week. All the rest of the teams continued working.
 * Some issues were postponed to 4th iteration: dealing with skills, recommendation in profile, due to the complexity of work.
+* Career portfolio was cancelled, due to not necessity. Every thing the user would like to add as portfolio, there will be an option to add links, and to add a link to linked and github, so there will not be a need to hold big storage.
 
 ##Roles:
 Master SCRUM
@@ -36,10 +37,8 @@ Issues after Iteration 3:
 <img src="https://github.com/moria0525/MadeinJLM-students/blob/master/docs/issues%20after%20Itration%203.JPG">
 
 
-
-
 ##Tests:
-Will be take during the iteration while writing and coding.
+Tests were taken, by checking the submission of the data wanted in database and the behaviour of the browser.
 
 ##Points Summary:
 * Statistics - 13 points.
