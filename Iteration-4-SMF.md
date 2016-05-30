@@ -2,7 +2,7 @@
 SMF - Skilles Mobile and Final. <br>
 The main goal of this iteration is to develop the skilles field - adding and editing and deleting.
 Plus, Customizing mobile application.
-Checking all the application toward the completion project.
+Checking all the application toward the completion project. This is the final iteration and in this one we will go over all the code and correct spelling, optimise to how we want the code to be - final finishes. After this iteration the product will be fully ready.
 
 ###Use cases:
 
@@ -42,15 +42,16 @@ Will be take during the iteration while writing and coding.
 
 ##Points Summary:
 * Last finish - 1 points.
-* Editing data in student table - 3 points.
 * Mobile optimisation - 3 points.
-* Delete or Add languages to Student  - 5 points.
+* Delete or Add languages to Student  - 3 points.
 * Profile strength - 5 points.
 * Delete or Add recommendation to Student - 5 points.
 * Class JLM - 5 points.
 * Delete or Add skills to Student (b)  - 21 points.
 * Admin user  - 21 points. <br>
-Points summary: total 69 points.
+* User/developer manual - 1 points.
+
+Points summary: total 65 points.
 
 ##Links
 Under Construction
