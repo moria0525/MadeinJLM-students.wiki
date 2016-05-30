@@ -53,14 +53,15 @@ Points summary: total 42 points.
 
 
 ##Refactoring
- 
-During development, We had problems with "Change activation status". Problems can be divided to "smells" according the refactoring list:
+
+While developing, we had to clarify the fields for the user. Things were initially written in an unclear language and there were fields that were un-clear of their purpose. So we changed the language into a correct one, and erase the un-needed fields, so that the user won't have the dilemma what those fields are, and maybe won't have the will to fill in the profile because it's too large.  
+During development, We had problems with Admin code. Every time we tried to add code for admin user, it ruined the views. So we added things one by one, and in the end things worked. But there were dead code that we handled.   
 
 |       | Smell                  | Description               |Refactoring |   
 |-------|------------------------|---------------------------|---------------------------------|
 |   1   |Duplicated Code             | There are duplicated code in the repo |Another look for finding and deleting duplicated codes |
 |   2   |Uncommunicative Name   | Names in the html page were changed so that users will know what is the meaning |Names were changed |
-|   3   |Dead code             | Un-needed controller | Erasing |
+|   3   |Dead code             | Un-needed code for admin | Erasing |
 
 
 ##Links
