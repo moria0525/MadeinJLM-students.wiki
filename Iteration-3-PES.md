@@ -14,6 +14,7 @@ You can see the full list of our use-cases in our [SRS](https://github.com/moria
 * One of our team member was out for military service, and had an absence of one week. All the rest of the teams continued working.
 * Some issues were postponed to 4th iteration: dealing with skills, recommendation in profile, due to the complexity of work.
 * Career portfolio was cancelled, due to not necessity. Every thing the user would like to add as portfolio, there will be an option to add links, and to add a link to linked and github, so there will not be a need to hold big storage.
+* Adding languages to student was postponed to next iteration, due to complexity and to several familiar issues with skills adding, that will take place in next iteration - the most complex feature in profile editing.
 
 ##Roles:
 Master SCRUM
@@ -46,7 +47,7 @@ Tests were taken, by checking the submission of the data wanted in database and 
 * Delete or add "Career portfolio" to Student - 3 points.
 * Delete or add recommendation to Student - 5 points.
 * Delete or add languages to Student - 5 points.
-* Delete or add skills to Student - 5 points.
+* Delete or add skills to Student (a) - 5 points.
 * Profile development - 8 points. <br>
 Points summary: total 42 points.
 
