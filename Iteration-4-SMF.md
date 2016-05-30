@@ -48,7 +48,7 @@ Will be take during the iteration while writing and coding.
 * Profile strength - 5 points.
 * Delete or Add recommendation to Student - 5 points.
 * Class JLM - 5 points.
-* Delete or Add skills to Student  - 21 points.
+* Delete or Add skills to Student (b)  - 21 points.
 * Admin user  - 21 points. <br>
 Points summary: total 69 points.
 
