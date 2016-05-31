@@ -1,6 +1,11 @@
 ##Iteration goals:
 PES - Profile Editing and Statistics. <br>
-The main goal of this iteration is to develop the profile fields - adding and editing, and to give the feeling of a real acting application, that holds data-base and connected. Plus, we will deal with the statistics for how many viewers, why a students is de-activating etc. 
+The main goal of this iteration is to develop the profile fields - adding and editing, and to give the feeling of a real acting application, that holds data-base and connected. Plus, we will deal with the statistics for how many viewers, why a students is de-activating etc. <br>
+List of goals:
+* Editing profile
+* Profile fields
+* Saving data in DB
+* Statistics - how many watched my profile
 
 ###Use cases:
 Among the work "behind the scene" as was mentioned, those use cases will be handled:
