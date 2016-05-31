@@ -6,6 +6,7 @@ List of goals:
 * Profile fields
 * Saving data in DB
 * Statistics - how many watched my profile
+* Start working on skills
 
 ###Use cases:
 Among the work "behind the scene" as was mentioned, those use cases will be handled:
