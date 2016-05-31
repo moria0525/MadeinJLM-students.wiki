@@ -43,8 +43,9 @@ Issues after Iteration 3:
 <img src="https://github.com/moria0525/MadeinJLM-students/blob/master/docs/issues%20after%20Itration%203.JPG">
 
 
-##Tests:
-Tests were taken, by checking the submission of the data wanted in database and the behaviour of the browser.
+##Tests - Unit tests:
+Tests were taken, by checking the submission of the data wanted in database and the behaviour of the browser. <br>
+There are no unit tests in php by TDD, therefore we are checking ourselves by editing the profile locally, on local host using XAMPP, each of us in his computer, if the data is being saved in the DB.
 
 ##Points Summary:
 * Statistics - 13 points.
