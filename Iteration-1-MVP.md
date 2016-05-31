@@ -1,6 +1,13 @@
 ##Iteration goals:
 In this iteration we will give the client the first touch with the future app.
-Here the client can see the screens and some of the functionality of the first features, and the most important. We will be able to press buttons an creating a profile.
+Here the client can see the screens and some of the functionality of the first features, and the most important. We will be able to press buttons an creating a profile. <br>
+Lists of goals:
+* Login page
+* Change password page
+* Forgot password page
+* Functions for passwords
+* Services
+* Controllers
 
 ###use cases:
 * Sign-up
@@ -30,8 +37,7 @@ Issues after Iteration 1 MVP:
 <img src="https://github.com/moria0525/MadeinJLM-students/blob/master/docs/issues%20after%20MVP..png">
 
 ##Tests:
-Tests will be held by team and client.
-Various browsers.
+We will check ourselves by trying. If all functions are written correctly, the password features should work. We will add ourselves to the database through the website - the login page and try to change our passwords, try to "forget" our passwords, and see if we succeeded. Plus, we will use printings to console to find out where things are not working.  
 
 ##Points Summary:
 * Terms of use - 5 points
