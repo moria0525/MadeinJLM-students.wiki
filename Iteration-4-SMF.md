@@ -59,3 +59,15 @@ Under Construction
 ##Client connections:
 
 ##Iteration Summary:
+
+
+## Project Summary Report
+###Manuals:
+[User Manual](#) <br>
+[Developer Manual](#) <br>
+
+###Team's Spirit
+
+###Developing Process
+
+###Project Reflexion
