@@ -25,7 +25,7 @@ Team
 [Iteration 4 Issues](https://github.com/moria0525/MadeinJLM-students/milestones/Iteration%204%20-%20SMF)
 
 Issues before Iteration 4 : 
-
+<img src="https://github.com/moria0525/MadeinJLM-students/blob/master/docs/issues%20before%20Itration%204.JPG">
 
 
 Issues during Iteration 4: 
