@@ -2,7 +2,14 @@
 SMF - Skilles Mobile and Final. <br>
 The main goal of this iteration is to develop the skilles field - adding and editing and deleting.
 Plus, Customizing mobile application.
-Checking all the application toward the completion project. This is the final iteration and in this one we will go over all the code and correct spelling, optimise to how we want the code to be - final finishes. After this iteration the product will be fully ready.
+Checking all the application toward the completion project. This is the final iteration and in this one we will go over all the code and correct spelling, optimise to how we want the code to be - final finishes. After this iteration the product will be fully ready. <br>
+Tasks:
+* Mobile optimisation
+* Admin 
+* Profile strength feature
+* Manuals
+* Project summary
+* Clean-up the unwanted mess...
 
 ###Use cases:
 
@@ -12,7 +19,9 @@ Among the work "behind the scene" as was mentioned, those use cases will be hand
 You can see the full list of our use-cases in our [SRS](https://github.com/moria0525/MadeinJLM-students/blob/master/docs/se-srs-madeinJLMstudents-V1.1.pdf) page 4
 
 ###Retro prespective - goals and results:
-
+* Team - During the iteration, one member - Yoad, had to go to reserve duty in IDF, so we had two less writing hands one one less thinking mind. Therefore, we succeeded handling our work and finishing the project. 
+* Admin - Admin task was very unreasonable task for us, because it is almost exactly the things the company team had to develop, plus the ability to erase students and to authorise skills. 
+* We all sat and gave our best to finish the project on time. 
 
 
 ##Roles:
@@ -37,8 +46,9 @@ Issues after Iteration 4:
 image here
 
 
-##Tests:
-Will be take during the iteration while writing and coding.
+##Tests - Unit tests:
+Unit tests are being taken while using mongoDB. We are not using mongoDB, and there are no init tests in php, therefore were didn't had those kind of tests. 
+We tested ourselves using the local host method, which we've used during the whole project, and that made itself very efficient. Every programmer write his/her own codes for his tasks in his pc, and testing the changes in the local host. If the result is the one wanted, he/she can push the changes to the git repository.
 
 ##Points Summary:
 * Last finish - 1 points.
@@ -54,11 +64,17 @@ Will be take during the iteration while writing and coding.
 Points summary: total 65 points.
 
 ##Links
-Under Construction
+[UML modeling](https://github.com/moria0525/MadeinJLM-students/wiki/SDS#2-uml-modeling) <br>
+[Wanted behaviour](https://github.com/moria0525/MadeinJLM-students/wiki/SDS#behaviour) <br>
 
 ##Client connections:
+There are regularly meetings taking place, you can see them [here](https://github.com/moria0525/MadeinJLM-students/wiki/SRS#record-of-communication-with-client)
 
 ##Iteration Summary:
+* All tasks finished.
+* The app is ready to use, according the user manual.
+* You can sign in, sign up, change your password if you want or if you forgot it, you can change your working status, edit you details and know if your profile is strong enough.
+* Iteration finished, now it's time for project summary...
 
 
 ## Project Summary Report
