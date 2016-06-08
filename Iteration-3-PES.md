@@ -58,6 +58,13 @@ There are no unit tests in php by TDD, therefore we are checking ourselves by ed
 * Profile development - 8 points. <br>
 Points summary: total 42 points.
 
+##Code Review
+* alonshmilo: [Code Comment](https://github.com/moria0525/MadeinJLM-students/commit/c5a7bca7801c014e44e80920b25573f6e0b11660)
+* Think-Smart: [Code Comment](https://github.com/moria0525/MadeinJLM-students/commit/b7bd563d149d69a3d4ff55cc0cd327552387813c)
+* moria0525: [Code Comment](https://github.com/moria0525/MadeinJLM-students/commit/41002130a0babdedd6585662ace9d14c812bc961)
+* Dor-H: [Code Comment](https://github.com/moria0525/MadeinJLM-students/commit/59080ee0c60fe83cc45a138582fd011672f74372)
+* sh00ki: [Code Comment](https://github.com/moria0525/MadeinJLM-students/commit/20d404a6b174e9f65526f133b046bf293f239132)
+
 
 ##Refactoring
 
