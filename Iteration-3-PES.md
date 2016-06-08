@@ -59,11 +59,11 @@ There are no unit tests in php by TDD, therefore we are checking ourselves by ed
 Points summary: total 42 points.
 
 ##Code Review
-* alonshmilo: [Code Comment](https://github.com/moria0525/MadeinJLM-students/commit/c5a7bca7801c014e44e80920b25573f6e0b11660) <br>
-[Code Comment 2](https://github.com/moria0525/MadeinJLM-students/commit/c795cee09a12410885dbad96d63a28cfb9613856#commitcomment-17786936)
 * Think-Smart: [Code Comment](https://github.com/moria0525/MadeinJLM-students/commit/b7bd563d149d69a3d4ff55cc0cd327552387813c)
 * moria0525: [Code Comment](https://github.com/moria0525/MadeinJLM-students/commit/41002130a0babdedd6585662ace9d14c812bc961)
 * Dor-H: [Code Comment](https://github.com/moria0525/MadeinJLM-students/commit/59080ee0c60fe83cc45a138582fd011672f74372)
+* alonshmilo: [Code Comment](https://github.com/moria0525/MadeinJLM-students/commit/c5a7bca7801c014e44e80920b25573f6e0b11660) <br>
+[Code Comment 2](https://github.com/moria0525/MadeinJLM-students/commit/c795cee09a12410885dbad96d63a28cfb9613856#commitcomment-17786936)
 * sh00ki: [Code Comment 1](https://github.com/moria0525/MadeinJLM-students/commit/20d404a6b174e9f65526f133b046bf293f239132) <br>
 [Code Comment 2](https://github.com/moria0525/MadeinJLM-students/commit/f96caabf34668f71ae3dfb1754f1578908c0bffa)
 
