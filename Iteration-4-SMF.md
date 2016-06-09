@@ -89,8 +89,8 @@ There are regularly meetings taking place, you can see them [here](https://githu
 
 ## Project Summary Report
 ###Manuals:
-[User Manual](#) <br>
-[Developer Manual](#) <br>
+[User Manual](https://github.com/moria0525/MadeinJLM-students/wiki/User-Manual) <br>
+[Developer Manual](https://github.com/moria0525/MadeinJLM-students/wiki/Developers-Manual) <br>
 
 ###Team's Spirit
 
