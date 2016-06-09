@@ -63,6 +63,16 @@ We tested ourselves using the local host method, which we've used during the who
 
 Points summary: total 65 points.
 
+##Code Review
+* Think-Smart: [Code Comment](https://github.com/moria0525/MadeinJLM-students/commit/508eec685429c6785f13634f27ecfc017a5c0c1b)
+* moria0525: [Code Comment](#)
+* Dor-H: [Code Comment](#)
+* alonshmilo: [Code Comment](#) <br>
+[Code Comment 2](#)
+* sh00ki: [Code Comment 1](#) <br>
+[Code Comment 2](#)
+
+
 ##Links
 [UML modeling](https://github.com/moria0525/MadeinJLM-students/wiki/SDS#2-uml-modeling) <br>
 [Wanted behaviour](https://github.com/moria0525/MadeinJLM-students/wiki/SDS#behaviour) <br>
