@@ -93,6 +93,14 @@ There are regularly meetings taking place, you can see them [here](https://githu
 [Developer Manual](https://github.com/moria0525/MadeinJLM-students/wiki/Developers-Manual) <br>
 
 ###Team's Spirit
+At the beginning of the project, we have used the [Code of Conduct](https://github.com/moria0525/MadeinJLM-students/wiki/Team#code-of-conduct) for the project being at progress. <br>
+
+From the beginning we have explained our [Team Diversity](https://github.com/moria0525/MadeinJLM-students/wiki/Team#team-diversity), and during the project none of us harassed anyone else in the Team. For an example - 3 members of our team are traditional jewish that don't work on Saturdays. Therefore, none of them were forced to work on Saturdays, against is/her belief. <br>
+
+The whole team knows each other from college, 2 members even know each other from before. We are all grown-ups that knows how to behave and how to treat each other. No one ever spoke to the other is dis-respectful language, personal attack, insult etc.
+
+During the project, all of us 
+ 
 
 ###Developing Process
 
