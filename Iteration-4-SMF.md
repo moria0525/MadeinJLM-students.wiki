@@ -99,7 +99,9 @@ From the beginning we have explained our [Team Diversity](https://github.com/mor
 
 The whole team knows each other from college, 2 members even know each other from before. We are all grown-ups that knows how to behave and how to treat each other. No one ever spoke to the other is dis-respectful language, personal attack, insult etc.
 
-During the project, all of us 
+During the project, all of us were involved professionally in the project. We all have commits, issues and tasks, and we all helped each other close all the issues open in every iteration. We all saw it especially on iteration 3, when we used the code review tool. Each of us had to comment on another's commits, and have remarks - for good and for bad. We saw both of the things: First, we saw remarks that were meant to show mistakes and uncleared code. In that case, the remark was respectful and the answer was straight to the point and understanding that this is for us, for us being  professionals. Second, an most, we saw a lot of praising comments, for the good work each of us thought the others did.  
+
+ 
  
 
 ###Developing Process
