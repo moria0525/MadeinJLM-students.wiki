@@ -38,7 +38,7 @@ Issues before Iteration 4 :
 
 
 Issues during Iteration 4: 
-
+<img src="https://github.com/moria0525/MadeinJLM-students/blob/master/docs/issues%20during%20itration%204.JPG">
 
 
 Issues after Iteration 4: 
