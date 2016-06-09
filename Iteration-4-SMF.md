@@ -63,7 +63,7 @@ We tested ourselves using the local host method, which we've used during the who
 
 Points summary: total 65 points.
 
-##Code Review
+##Code Review - to finish!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
 * Think-Smart: [Code Comment](https://github.com/moria0525/MadeinJLM-students/commit/508eec685429c6785f13634f27ecfc017a5c0c1b)
 * moria0525: [Code Comment](#)
 * Dor-H: [Code Comment](#)
