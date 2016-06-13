@@ -91,6 +91,17 @@ MadeinJLM Jobs is a web application so there is no need to install anything.
 <img src="https://github.com/moria0525/MadeinJLM-students/blob/master/docs/User-Manual/reset%20password%20email%20not%20exist.JPG">
 * **solution:** Check the integrity of the email
 
+--
+* **'The Password is too short. It should at least be 6 characters long'** <br>
+<img src="https://github.com/moria0525/MadeinJLM-students/blob/master/docs/User-Manual/change%20password%20-%20password%20short.JPG">
+* **solution:** select another password at least 6 characters
+
+--
+
+* **'Passwords did not match'** <br>
+<img src="https://github.com/moria0525/MadeinJLM-students/blob/master/docs/User-Manual/change%20password%20-%20passwords%20not%20match.JPG">
+* **solution:** Check that both identity passwords
+
 
 ##[Change Password](job.madeinjlm.org/MadeinJLM-students/mockup/change-password)
 #Forget Password Process
