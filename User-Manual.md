@@ -131,10 +131,17 @@ MadeinJLM Jobs is a web application so there is no need to install anything.
 #View and Change profile Process
 <img src="https://github.com/moria0525/MadeinJLM-students/blob/master/docs/User-Manual/profile%20full.JPG"><br>
 
-1.The user can edit his profile fields.
-2.The user can add a profile image.
-3.he user can deactivate/active by clicking the button activation.
+1.The user can edit his profile fields.<br>
+example to edit 'skills' field : <br>
+<img src="https://github.com/moria0525/MadeinJLM-students/blob/master/docs/User-Manual/addskill.JPG.JPG">
+2.The user can add a profile image.<br>
+<img src="https://github.com/moria0525/MadeinJLM-students/blob/master/docs/User-Manual/change%20profile%20picture.JPG"><br>
+3.he user can deactivate/active by clicking the button activation.<br>
+<img src="https://github.com/moria0525/MadeinJLM-students/blob/master/docs/User-Manual/pop%20up%20status.JPG"><br>
 
+4.The user can click the gear to perform:
+*Change Password
+*Log out
 
 
 
