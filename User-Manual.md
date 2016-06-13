@@ -9,8 +9,8 @@ MadeinJLM Jobs is a web application so there is no need to install anything.
 ### How to work with the app?
 * [Sign-up](https://github.com/moria0525/MadeinJLM-students/wiki/User-Manual#sign-up)
 * [Sign-in](https://github.com/moria0525/MadeinJLM-students/wiki/User-Manual#sign-in)
-* [Forgot Password](https://github.com/moria0525/MadeinJLM-students/wiki/User-Manual#Forget-Password)
-* [Change Password](https://github.com/moria0525/MadeinJLM-students/wiki/User-Manual#Change-Password)
+* [Forgot Password](https://github.com/moria0525/MadeinJLM-students/wiki/User-Manual#Forget-password)
+* [Change Password](https://github.com/moria0525/MadeinJLM-students/wiki/User-Manual#Change-password)
 * [View and Change profile](https://github.com/moria0525/MadeinJLM-students/wiki/User-Manual#view-and-change-profile)
 
 
