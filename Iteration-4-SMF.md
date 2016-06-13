@@ -108,7 +108,15 @@ The develop progress was divided into 4, or actually 5 iterations:
 * Iteration 2 - BPA - Basic Profile and Activation.
 * Iteration 3 - PES - Profile Editing and Statistics
 * Iteration 4 - SMF - Skilles Mobile and Final
+Those iterations were set for 2 reasons:
+* The initial lecturer set it up according to the course's schedule.
+* During the inception of the project and the planning part, we saw that this distribution makes sense and is enough for us to finish the project on time.
 
+About the process itself:
+* Duration - the duration of the iterations were enough.
+* Number of iterations - The number of iterations were enough
+* Points - we set up a system of points for tasks, by fibonacci: 1, 2, 3 , 5, 8, 13 until 21. 1 means that this task is very easy and almost doesn't take time, and 21 is the hardest and the programmer has to give it enough time to handle, and that there might be new things that he/she has to learn in order to do the task. This systems helped us very much to understand the complexity of the tasks in every iteration, and to know what we are dealing with. Especially planning our time to work on the project, next to other things in out lives. 
+* Github management - By the existence of github, also the git orders in bash, but especially the github site, it was much easier to manage the project and to inspect on the tasks were given. The tasks were presented as issues, and every issue was assigned to iteration, and by that it was very easy to know how the iteration is progressing. The huboard. 
 
 
 ###Project Reflexion
