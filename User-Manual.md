@@ -9,9 +9,10 @@ MadeinJLM Jobs is a web application so there is no need to install anything.
 ### How to work with the app?
 * Sign-up
 * Sign-in
-* ForgotPassword
+* Forgot Password
+* Change Password
 * View and Change profile
-* Change password
+
 
 ##[Sign-up](job.madeinjlm.org/MadeinJLM-students/mockup/)
 #Sign-up Process
@@ -33,10 +34,6 @@ MadeinJLM Jobs is a web application so there is no need to install anything.
 
 <img src="https://github.com/moria0525/MadeinJLM-students/blob/master/docs/User-Manual/sign%20up%20email%20activtion.JPG">
 
-Activtion Email:
-
-<img src="https://github.com/moria0525/MadeinJLM-students/blob/master/docs/User-Manual/Gmail%20-%20Activated%20your%20account.jpg" >
-
 #errors in process <br>
 * **'This Email is already in use'** <br>
 <img src="https://github.com/moria0525/MadeinJLM-students/blob/master/docs/User-Manual/sign%20up%20email%20used.JPG">
@@ -53,6 +50,77 @@ Activtion Email:
 * **'Fill field 'I agree to Term Of Use' if you want to continue'** <br>
 <img src="https://github.com/moria0525/MadeinJLM-students/blob/master/docs/User-Manual/sign%20up%20term.png">
 * **solution:**  select another password at least 6 characters
+
+
+##[Sign-in](job.madeinjlm.org/MadeinJLM-students/mockup/)
+#Sign-in Process
+<img src="https://github.com/moria0525/MadeinJLM-students/blob/master/docs/User-Manual/sign%20in.JPG"><br>
+
+1.The user enters: <br>
+* your Email 
+* your password
+* Remember me(optional)
+ 
+2.After clicking "SIGN IN", the user gets his profile screen.
+
+<img src="https://github.com/moria0525/MadeinJLM-students/blob/master/docs/User-Manual/sign%20in%20success.JPG">
+
+#error in process <br>
+* **'Wrong Email or Password'** <br>
+<img src="https://github.com/moria0525/MadeinJLM-students/blob/master/docs/User-Manual/sign%20in%20wrong%20email%20or%20pass.JPG">
+* **solution:** Check the integrity of the email or password
+
+
+##[Forget Password](job.madeinjlm.org/MadeinJLM-students/mockup/reset-password)
+#Forget Password Process
+<img src="https://github.com/moria0525/MadeinJLM-students/blob/master/docs/User-Manual/reset%20password.JPG"><br>
+
+1.The user enters: <br>
+* your Email 
+ 
+2.After clicking "SEND", the user receives an email password reset.
+
+3.The user clicks the link in the email to reset your password.
+
+4.The user selects a new password in 'new password' screen.
+
+<img src="https://github.com/moria0525/MadeinJLM-students/blob/master/docs/User-Manual/change%20password%20success.JPG">
+
+#error in process <br>
+* **'We don't have an account with this email'** <br>
+<img src="https://github.com/moria0525/MadeinJLM-students/blob/master/docs/User-Manual/reset%20password%20email%20not%20exist.JPG">
+* **solution:** Check the integrity of the email
+
+
+##[Change Password](job.madeinjlm.org/MadeinJLM-students/mockup/change-password)
+#Forget Password Process
+<img src="https://github.com/moria0525/MadeinJLM-students/blob/master/docs/User-Manual/change%20password.JPG"><br>
+
+1.The user enters: <br>
+* new Password
+* Confirm new Password
+ 
+2.After clicking "CHANGE", The password of a user changes a new password.
+
+<img src="https://github.com/moria0525/MadeinJLM-students/blob/master/docs/User-Manual/change%20password%20success.JPG">
+
+#errors in process <br>
+* **'The Password is too short. It should at least be 6 characters long'** <br>
+<img src="https://github.com/moria0525/MadeinJLM-students/blob/master/docs/User-Manual/change%20password%20-%20password%20short.JPG">
+* **solution:** select another password at least 6 characters
+
+--
+
+* **'Passwords did not match'** <br>
+<img src="https://github.com/moria0525/MadeinJLM-students/blob/master/docs/User-Manual/change%20password%20-%20passwords%20not%20match.JPG">
+* **solution:** Check that both identity passwords
+
+
+
+
+
+
+
 
 
 
