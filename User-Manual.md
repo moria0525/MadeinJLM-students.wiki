@@ -13,5 +13,20 @@ MadeinJLM Jobs is a web application so there is no need to install anything.
 * View and Change profile
 * Change password
 
+#[Sign-up](job.madeinjlm.org/MadeinJLM-students/mockup/)
+<img src="https://github.com/moria0525/MadeinJLM-students/blob/master/docs/User-Manual/sign%20up.JPG"><br>
+    1.The user enters: <br>
+      * First name 
+      * Last name 
+      * Email 
+      * Password
+      * Confirm password 
+      * agreement to the terms of use for organization 'Madein-JLM' 
+
+
+
+
+
+
 ### Technical Support and bugs
 * For technical support please contact the [team](https://github.com/moria0525/MadeinJLM-students/wiki/Team)
