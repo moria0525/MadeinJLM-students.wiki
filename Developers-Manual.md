@@ -11,6 +11,25 @@ The code is managed on 'github', and written the following languages:
 * JS
 * PHP
 
+###client side- angular
+route, directive, services, controller
+
+
+###server side- angular
+route in htaccess, classes, API
+
+
+
+
+
+
+
+
+
+
+
+
+
 ###License
 This code is open-source, under the copy-rights "Azrieli - Jerusalem Collage of Engineering".
 
