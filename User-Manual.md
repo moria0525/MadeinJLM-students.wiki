@@ -14,14 +14,30 @@ MadeinJLM Jobs is a web application so there is no need to install anything.
 * Change password
 
 #[Sign-up](job.madeinjlm.org/MadeinJLM-students/mockup/)
+-Sign-In Process
 <img src="https://github.com/moria0525/MadeinJLM-students/blob/master/docs/User-Manual/sign%20up.JPG"><br>
-    1.The user enters: <br>
-      * First name 
-      * Last name 
-      * Email 
-      * Password
-      * Confirm password 
-      * agreement to the terms of use for organization 'Madein-JLM' 
+1.The user enters: <br>
+* First name 
+* Last name 
+* Email 
+* Password
+* Confirm password 
+* agreement to the terms of use for organization 'Madein-JLM' 
+
+2.After clicking "SIGN UP", the user receives an activation email to activate your account.
+
+3.The user will activate your account by clicking the link in the activation email.
+
+4.Active account!
+
+-errors
+*error: 'This Email is already in use'
+<img src="https://github.com/moria0525/MadeinJLM-students/blob/master/docs/User-Manual/sign%20up%20email%20used.JPG">
+solution:go to SIGN-IN
+
+
+
+
 
 
 
