@@ -86,7 +86,7 @@ MadeinJLM Jobs is a web application so there is no need to install anything.
 
 <img src="https://github.com/moria0525/MadeinJLM-students/blob/master/docs/User-Manual/change%20password%20success.JPG">
 
-#error in process <br>
+#errors in process <br>
 * **'We don't have an account with this email'** <br>
 <img src="https://github.com/moria0525/MadeinJLM-students/blob/master/docs/User-Manual/reset%20password%20email%20not%20exist.JPG">
 * **solution:** Check the integrity of the email
@@ -104,7 +104,7 @@ MadeinJLM Jobs is a web application so there is no need to install anything.
 
 
 ##[Change Password](job.madeinjlm.org/MadeinJLM-students/mockup/change-password)
-#Forget Password Process
+#Change Password Process
 <img src="https://github.com/moria0525/MadeinJLM-students/blob/master/docs/User-Manual/change%20password.JPG"><br>
 
 1.The user enters: <br>
@@ -126,6 +126,14 @@ MadeinJLM Jobs is a web application so there is no need to install anything.
 <img src="https://github.com/moria0525/MadeinJLM-students/blob/master/docs/User-Manual/change%20password%20-%20passwords%20not%20match.JPG">
 * **solution:** Check that both identity passwords
 
+
+##[View and Change profile](job.madeinjlm.org/MadeinJLM-students/mockup/profile)
+#View and Change profile Process
+<img src="https://github.com/moria0525/MadeinJLM-students/blob/master/docs/User-Manual/profile%20full.JPG"><br>
+
+1.The user can edit his profile fields.
+2.The user can add a profile image.
+3.he user can deactivate/active by clicking the button activation.
 
 
 
