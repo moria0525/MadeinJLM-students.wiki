@@ -16,7 +16,8 @@ MadeinJLM Jobs is a web application so there is no need to install anything.
 ##[Sign-up](job.madeinjlm.org/MadeinJLM-students/mockup/)
 #Sign-up Process
 <img src="https://github.com/moria0525/MadeinJLM-students/blob/master/docs/User-Manual/sign%20up.JPG"><br>
-1.The user enters: <br>
+
+1.The user enters(All fields obligatory for filling): <br>
 * First name 
 * Last name 
 * Email 
@@ -30,10 +31,28 @@ MadeinJLM Jobs is a web application so there is no need to install anything.
 
 4.Active account!
 
+<img src="https://github.com/moria0525/MadeinJLM-students/blob/master/docs/User-Manual/sign%20up%20email%20activtion.JPG">
+
+Activtion Email:
+
+<img src="https://github.com/moria0525/MadeinJLM-students/blob/master/docs/User-Manual/Gmail%20-%20Activated%20your%20account.jpg" >
+
 #errors in process <br>
-* 'This Email is already in use'
+* **'This Email is already in use'** <br>
 <img src="https://github.com/moria0525/MadeinJLM-students/blob/master/docs/User-Manual/sign%20up%20email%20used.JPG">
-solution:go to SIGN-IN
+* **solution:** go to Sign-in
+
+--
+
+* **'The Password is too short. It should at least be 6 characters long'** <br>
+<img src="https://github.com/moria0525/MadeinJLM-students/blob/master/docs/User-Manual/sign%20up%20password%20short.JPG">
+* **solution:**  select another password at least 6 characters
+
+--
+
+* **'Fill field 'I agree to Term Of Use' if you want to continue'** <br>
+<img src="https://github.com/moria0525/MadeinJLM-students/blob/master/docs/User-Manual/sign%20up%20term.png">
+* **solution:**  select another password at least 6 characters
 
 
 
