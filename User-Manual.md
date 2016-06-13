@@ -31,7 +31,7 @@ MadeinJLM Jobs is a web application so there is no need to install anything.
 4.Active account!
 
 -errors <br>
-*error: 'This Email is already in use'
+* 'This Email is already in use'
 <img src="https://github.com/moria0525/MadeinJLM-students/blob/master/docs/User-Manual/sign%20up%20email%20used.JPG">
 solution:go to SIGN-IN
 
