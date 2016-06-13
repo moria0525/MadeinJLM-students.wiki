@@ -123,3 +123,9 @@ About the process itself:
 #### 3 Main lessons we've learned:
 
 ####What worked, and what didn't
+
+####Challenges along the way
+
+####Work with customer
+
+####Tools 
