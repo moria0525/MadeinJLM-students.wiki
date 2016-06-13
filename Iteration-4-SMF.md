@@ -111,6 +111,7 @@ The develop progress was divided into 4, or actually 5 iterations:
 Those iterations were set for 2 reasons:
 * The initial lecturer set it up according to the course's schedule.
 * During the inception of the project and the planning part, we saw that this distribution makes sense and is enough for us to finish the project on time.
+* As you can see, we gave every iteration a name, that express the main tasks to be fulfilled in this iteration. It gave us a purpose and a declaration of what are targets are, what we want to show and to develop in this iteration.
 
 About the process itself:
 * Duration - the duration of the iterations were enough.
@@ -121,11 +122,25 @@ About the process itself:
 
 ###Project Reflexion
 #### 3 Main lessons we've learned:
+* The requirements stage - in this stage we have written all the requirements we need for developing and for the software itself. This stage is extremely important, because eventually, this is a list of things needed to be considered while developing the software, and it divided to several types: technical, developing environment: those things are important for the developers so they will know in what platforms to use, what languages, what technics etc. Plus, features: what features the customer wants, so we will know how to divide the iterations in the ZFR, and to get the first clue of what the size of the software is. This is a critical stage. The review in class gave us comments, and a direction on how to plan the project. We got comments on user-stories and use-cases. After the review, we sat down again on our SRS document and improved it so the use cases will be more effective and relevant, and he user-stories will be more comprehensive. We've learned a lot on how a project should be started by that stage.
+* A very important thing we've learned, that in the ZFR stage, dividing the rounds and iterations are very serious and critical. This is actually the stage when we decide how the process will look like, and what is the process of developing is actually is. Then, we decided what feature will be developed, and in this way we understood the actually size of every round, and we got a better clue on what the size of the project actually is. This stage is very important and should be carefully written and decided because is influences the whole developing process and can really ruin it, on the other side.
+* Working with the customer - We managed a meeting with our customer every end of iteration for showing our work in that iteration that has ended, and starting the next iteration. All the meeting were documented [here](https://github.com/moria0525/MadeinJLM-students/wiki/SRS#record-of-communication-with-client), and were distributed by the team e-mail - to the customer itself, to our personal mails and to the company group mail. Those meeting were wonderful because we always showed a new thing to the customer, and got good reviews from him.
+* Working with the other team - In parallel, the 2 teams worked together. One for the students part, us, and one for the companies. In result of the essence of the projects, the company team were depended on us for the database information the students enters, and they had to make sure with us that the information is being managed the way they needed. It didn't happened all the time, but when they needed help, they got it. Maybe it's worth to have a big one meeting at the start of iteration 1, to decide exactly what every side needs, and to try to monitor it during the whole process of developing. This problem was caused because the customer told to start whatever field we want for the profile. We think that, as we wanted, there should be a list for the first place that said exactly what the customer want in the profile, and it will prevent from all of us doing other things from each other, and expect that the other team "will come around".
 
 ####What worked, and what didn't
+* Worked - Team work. we always stayed in touch, helped each other, connected by mails, whatsapp, Facebook, often meeting in the college's lab, and at one of the team members' home. We always made sure that all the tasks are about to be finished at time and helped each other if we saw that it didn't.
+* Didn't quite worked - As we explained in the "lessons" part - working with the other team. We all had to work more together and even maybe to set a periodical meeting to see how we go from here.
 
 ####Challenges along the way
+One of the biggest challenges were to see our changes on screen. For that we used XAMPP and a local server to see the changes we made locally before we push it to git, and before it is distributed. 
+Plus, we all had to improve our english. And we all think we did.
 
 ####Work with customer
-
+Working with the customer was wonderful, a periodical meeting when iteration ends and iteration starts, as you can see [here](https://github.com/moria0525/MadeinJLM-students/wiki/SRS#record-of-communication-with-client). We know that the customer is happy with the result. He was always available to us on phone, and never missed an appointment. It was very helpful that he is a student like us in the JCE and even a neighbour to one of our team member, the relations were great.
+ 
 ####Tools 
+* We all used brackets as the developer tool. 
+* Also, as was mentioned before, we could check ourselves in local host using XAMPP. 
+* We used php language.
+* For the database - phpmyadmin and cpanel.
+* As a server - a server of one of our team members'.
