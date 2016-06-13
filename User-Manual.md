@@ -138,29 +138,16 @@ MadeinJLM Jobs is a web application so there is no need to install anything.
 <img src="https://github.com/moria0525/MadeinJLM-students/blob/master/docs/User-Manual/profile%20full.JPG"><br>
 
 1.The user can edit his profile fields.<br>
-example to edit 'skills' field : <br>
-<img src="https://github.com/moria0525/MadeinJLM-students/blob/master/docs/User-Manual/addskill.JPG.JPG">
-2.The user can add a profile image.<br>
-<img src="https://github.com/moria0525/MadeinJLM-students/blob/master/docs/User-Manual/change%20profile%20picture.JPG"><br>
-3.he user can deactivate/active by clicking the button activation.<br>
-<img src="https://github.com/moria0525/MadeinJLM-students/blob/master/docs/User-Manual/pop%20up%20status.JPG"><br>
+example to edit 'skills' field : <br><br>
+<img src="https://github.com/moria0525/MadeinJLM-students/blob/master/docs/User-Manual/addskill.JPG"><br><br>
+2.The user can add a profile image.<br><br>
+<img src="https://github.com/moria0525/MadeinJLM-students/blob/master/docs/User-Manual/change%20profile%20picture.JPG"><br><br>
+3.The user can deactivate/active by clicking the button activation.<br><br>
+<img src="https://github.com/moria0525/MadeinJLM-students/blob/master/docs/User-Manual/pop%20up%20status.JPG"><br><br>
 
-4.The user can click the gear to perform:
-*Change Password
-*Log out
-
-
-
-
-
-
-
-
-
-
-
-
-
+4.The user can click the gear to perform:<br>
+* Change Password<br>
+* Log out
 
 
 ### Technical Support and bugs
