@@ -120,3 +120,6 @@ About the process itself:
 
 
 ###Project Reflexion
+#### 3 Main lessons we've learned:
+
+####What worked, and what didn't
