@@ -14,6 +14,12 @@ MadeinJLM Jobs is a web application so there is no need to install anything.
 * View and Change profile
 
 
+*home screen
+
+<img src="https://github.com/moria0525/MadeinJLM-students/blob/master/docs/User-Manual/home.JPG">
+
+
+
 ##[Sign-up](job.madeinjlm.org/MadeinJLM-students/mockup/)
 #Sign-up Process
 <img src="https://github.com/moria0525/MadeinJLM-students/blob/master/docs/User-Manual/sign%20up.JPG"><br>
