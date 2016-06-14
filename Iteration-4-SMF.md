@@ -65,12 +65,11 @@ Points summary: total 65 points.
 
 ##Code Review - to finish!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
 * Think-Smart: [Code Comment](https://github.com/moria0525/MadeinJLM-students/commit/508eec685429c6785f13634f27ecfc017a5c0c1b)
-* moria0525: [Code Comment](#)
-* Dor-H: [Code Comment](#)
-* alonshmilo: [Code Comment](#) <br>
+* moria0525: [Code Comment](#) change
+* Dor-H: [Code Comment](https://github.com/moria0525/MadeinJLM-students/commit/eec2db0d71f46ac1da2b4eaf5cf5461a19a09f20)
+* alonshmilo: [Code Comment](#) <br> change
 [Code Comment 2](#)
-* sh00ki: [Code Comment 1](#) <br>
-[Code Comment 2](#)
+* sh00ki: no commits, on reserve duty in IDF
 
 
 ##Links
