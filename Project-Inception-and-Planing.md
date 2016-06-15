@@ -61,3 +61,19 @@ WebStorm <br>
 <a href="https://www.jetbrains.com/webstorm/">
 <img src="https://github.com/moria0525/MadeinJLM-students/blob/master/WI.jpg" width="50px" height="50px" />
 <br/>
+
+
+
+
+
+to copy to dev man
+
+### Risks management
+|       | Action                  | Description   |Page | 
+|-------|-----------------------|-------------|----|
+|   1   |Sign up      | blaaaaaaa |sdgsgsdgsssg|
+|   2   |Sign in      | blaaaaaaa |sdgsgsdgsssg|
+|   3   |Forgot password      | blaaaaaaa |sdgsgsdgsssg|
+|   4   |Change password      | blaaaaaaa |sdgsgsdgsssg|
+|   5   |Change status      | blaaaaaaa |sdgsgsdgsssg|
+|   6   |Edit profile-item      | blaaaaaaa |sdgsgsdgsssg|
