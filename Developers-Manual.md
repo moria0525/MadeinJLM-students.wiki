@@ -16,10 +16,10 @@ You can find and download in the code [page](https://github.com/moria0525/Madein
 ###Project code
 The code is managed on 'github', and written the following languages:
 * HTML
-* Angular
+* JS-Angular
 * CSS
-* JS
 * PHP
+* htaccess
 
 ###client side- angular
 route, directive, services, controller
