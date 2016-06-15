@@ -39,3 +39,53 @@ It is highly recommended to work with local host, such as XAMPP, to check yours 
 
 ###Bugs
 * For bugs support please contact the [team](https://github.com/moria0525/MadeinJLM-students/wiki/Team)
+
+
+
+
+```
+OpenBLAS/  
+├── benchmark                  Benchmark codes for BLAS
+├── cmake                      CMakefiles
+├── ctest                      Test codes for CBLAS interfaces
+├── driver                     Implement in C
+│   ├── level2
+│   ├── level3
+│   ├── mapper
+│   └── others                 Memory management, threading, etc
+├── exports                    Generate shared library
+├── interface                  Implement BLAS and CBLAS interfaces (calling driver or kernel)
+│   ├── lapack
+│   └── netlib
+├── kernel                     Optimized assembly kernels for CPU architectures
+│   ├── alpha
+│   ├── arm
+│   ├── arm64
+│   ├── generic                General kernel codes by C.
+│   ├── ia64
+│   ├── mips64
+│   ├── power
+│   ├── sparc
+│   ├── x86
+│   └── x86_64
+├── lapack                      Optimized LAPACK codes
+│   ├── getf2
+│   ├── getrf
+│   ├── getrs
+│   ├── laswp
+│   ├── lauu2
+│   ├── lauum
+│   ├── potf2
+│   ├── potrf
+│   ├── trti2
+│   └── trtri
+├── lapack-netlib               LAPACK codes from netlib
+├── reference                   BLAS Fortran reference implementation
+├── test                        Test codes for BLAS
+└── utest                       Regression test
+
+```
+
+
+
+
