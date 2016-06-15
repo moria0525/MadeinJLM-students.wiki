@@ -63,7 +63,7 @@ We've built several directives that helped us with the views:
 We've built the route system in .htaccess. For example: API/Student/Login  starts the function login that is in API_Student class which is in api-files/Student/index.php
 
 ####API
-Our API returns JSON.
+Our API is responsible for returning the information or actions while ensuring data security. The API returns the information and status in JSON format.
 
 ####Class
 We have several classes. The main are User and Student which extends User and they contain all the student functionality. 
@@ -174,7 +174,6 @@ plus: .htaccess, index.html, api.php, index.html
     ├── reset-password.html
     └──termOfUse.html 
 ├── .htacces
-├── admin.html
 ├── api.php 
 └── index.html                      
 
