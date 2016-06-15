@@ -44,19 +44,25 @@ It is highly recommended to work with local host, such as XAMPP, to check yours 
 
 
 ```
-OpenBLAS/  
-├── benchmark                  Benchmark codes for BLAS
-├── cmake                      CMakefiles
-├── ctest                      Test codes for CBLAS interfaces
-├── driver                     Implement in C
-│   ├── level2
-│   ├── level3
-│   ├── mapper
-│   └── others                 Memory management, threading, etc
-├── exports                    Generate shared library
-├── interface                  Implement BLAS and CBLAS interfaces (calling driver or kernel)
-│   ├── lapack
-│   └── netlib
+
+├── api-files                     server side
+│   ├── Admin
+       ├──index.php 
+│   ├── General
+       ├──index.php
+│   ├── Student
+       ├──index.php
+    └──index.html
+├── core                  
+│   ├── class
+       ├── Admin.php
+       ├── API.php
+       ├── Collection.php
+       ├── Cookie.php
+       ├── DB.php
+       ├── alpha
+    ├──config.php
+│   └── functions.php
 ├── kernel                     Optimized assembly kernels for CPU architectures
 │   ├── alpha
 │   ├── arm
