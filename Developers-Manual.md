@@ -36,6 +36,8 @@ There is no need in compiling and running, just entering the url. Also a recomme
 
 ###Checking
 It is highly recommended to work with local host, such as XAMPP, to check yours changes before you commit it.
+* #git clone 'our project'
+* Import the Data Base to your local host.
 
 ###Bugs
 * For bugs support please contact the [team](https://github.com/moria0525/MadeinJLM-students/wiki/Team)
