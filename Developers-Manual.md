@@ -21,14 +21,52 @@ The code is managed on 'github', and written the following languages:
 * PHP
 * htaccess
 
-###client side- angular
-route, directive, services, controller
 
-###server side- angular
-route in htaccess, classes, API
+###Client-side and Server-side
+We divided into two separate parts of the system depend on each other. The server side and client side.
+Client-side part is built from HTML, CSS, ANGULAR and consists of view, controller, directive, route, factory, filter.
+Server-side part is built from PDO, PHP, htaccess and consists of API, route, Classes.
 
-###License
-This code is open-source, under the copy-rights "Azrieli - Jerusalem Collage of Engineering".
+View -Responsible for site visibility. <br>
+Controller-Responsible for functionality. <br>
+Service- Responsible for communication with the API. <br>
+API- Worried about rest API (returns son). <br>
+Class:
+* Performs the actions
+* Save to database
+* Performs operations on the server
+
+### Client Side
+We have used routeProvider of angular. <br>
+Our *Views* are built from HTML and CSS. We have used ng-include to show parts of the sites that shows in more than one way.
+####Controllers
+Controllers are responsible for the functioning of different areas in the site. <br>
+* generalController - the whole site calibration
+* UserNotConnected - that controller is made for pages where the user is not connected. It has features like forgot password, login etc.
+* UserConnected - made for pages where the user is connected, like profile etc. It has functionality of adding skills for example.
+
+####Factory
+Is responsible for the communication with the API on server side. <br>
+Main services are:
+* general - is responsible for general things.
+* student - is related to student actions.
+
+####Directives
+We've built several directives that helped us with the views:
+* uploadFile - gets to what scope it will return the file, what files he receives etc.
+* affixMe - to create affix.
+* profileItem - every field in the profile use this directive. Gets a value, maxlength etc.
+* inputText, inputTextarea, inputSelect, inputFile - are used inside the profileItem directive.
+
+###Server Side
+####Route system
+We've built the route system in .htaccess. For example: API/Student/Login  starts the function login that is in API_Student class which is in api-files/Student/index.php
+
+####API
+Our API returns JSON.
+
+####Class
+We have several classes. The main are User and Student which extends User and they contain all the student functionality. 
 
 ###Directory structure and files in the project
 The project is divided in to several folders, every folder had it's files:
@@ -142,7 +180,8 @@ plus: .htaccess, index.html, api.php, index.html
 
 ```
 
-
+###License
+This code is open-source, under the copy-rights "Azrieli - Jerusalem Collage of Engineering".
 
 ###Compilation & Running
 There is no need in compiling and running, just entering the url. Also a recommendation is written in checking section on how to work.
@@ -154,7 +193,6 @@ It is highly recommended to work with local host, such as XAMPP, to check yours 
 
 ###Bugs
 * For bugs support please contact the [team](https://github.com/moria0525/MadeinJLM-students/wiki/Team)
-
 
 
 
