@@ -44,9 +44,6 @@ Issues during Iteration 4:
 Issues after Iteration 4: 
 <img src="https://github.com/moria0525/MadeinJLM-students/blob/master/docs/issues%20after%20Itration%204.png">
 
-image here
-
-
 ##Tests - Unit tests:
 Unit tests are being taken while using mongoDB. We are not using mongoDB, and there are no init tests in php, therefore were didn't had those kind of tests. 
 We tested ourselves using the local host method, which we've used during the whole project, and that made itself very efficient. Every programmer write his/her own codes for his tasks in his pc, and testing the changes in the local host. If the result is the one wanted, he/she can push the changes to the git repository.
