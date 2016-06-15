@@ -31,6 +31,109 @@ The project is divided in to several folders, every folder had it's files:
 * view - all the html files for angular
 plus: .htaccess, index.html, api.php, index.html
 
+
+
+```
+
+├── api-files                     
+   ├── Admin
+       └──index.php 
+   ├── General
+       └──index.php
+   ├── Student
+       └──index.php
+    └──index.html
+├── core                  
+   ├── class
+       ├── Admin.php
+       ├── API.php
+       ├── Collection.php
+       ├── Cookie.php
+       ├── DB.php
+       ├── DB_Action.php
+       ├── DB_Table.php
+       ├── Hash.php
+       ├── LinkedCollection.php
+       ├── Log.php
+       ├── sendMail.php
+       ├── Session.php
+       ├── Student.php
+       ├── User.php
+       └── UserBase.php
+    ├──config.php
+    └── functions.php
+├── css                     
+    ├── directive.css
+    ├── responsive.css
+    └── style.css
+├── img                      
+    ├── 0919_jerusalem10[1].jpg
+    ├── camera.png
+    └── logo.png
+├── js 
+    ├── admin.js
+    ├── angular.min.js
+    ├── angular-animate.js
+    ├── angular-animate.min.js
+    ├── angular-bind-html-compile.min.js
+    ├── angular-pageslide-directive.js
+    ├── angular-route.min.js
+    ├── angular-sanitize.min.js
+    ├── LinkedCollection.php
+    ├── app.js
+    ├── app-directive.js
+    ├── fuse.js
+    ├── massautocomplete.js
+    ├── ng-file-upload.js
+    ├── ng-file-upload-shim.js
+    ├── ng-img-crop.js
+    ├── profile.js
+    ├── student.js
+    └── ui-bootstrap-tpls-1.2.4.js           
+├── uploads                     
+   ├── cv
+   ├── profiles
+       ├──default
+   ├── Student
+       ├──index.php
+    └──index.html                   
+├── view                  
+   ├── directive
+       ├── changeProfileImage.html
+       ├── changeStatus.html
+       ├── editSkill.html
+       ├── profile-item.html
+       ├── profile-picture.html
+       └── upload-file.html
+    ├──include
+       ├── footer.html
+       ├── header-not-connected.html
+       ├── header-profile.html
+       └── nav.html
+    ├── activated.html
+    ├── admin.html
+    ├── admin-change-password.html
+    ├── admin-login.html
+    ├── admin-new-password.html
+    ├── admin-reset-password.html
+    ├── change-password.html
+    ├── companies.html
+    ├── home.html
+    ├── login.html
+    ├── new-password.html
+    ├── not-us.html
+    ├── profile.html
+    ├── reset-password.html
+    └──termOfUse.html 
+├── .htacces
+├── admin.html
+├── api.php 
+└── index.html                      
+
+```
+
+
+
 ###Compilation & Running
 There is no need in compiling and running, just entering the url. Also a recommendation is written in checking section on how to work.
 
@@ -45,54 +148,6 @@ It is highly recommended to work with local host, such as XAMPP, to check yours 
 
 
 
-```
-
-├── api-files                     server side
-│   ├── Admin
-       ├──index.php 
-│   ├── General
-       ├──index.php
-│   ├── Student
-       ├──index.php
-    └──index.html
-├── core                  
-│   ├── class
-       ├── Admin.php
-       ├── API.php
-       ├── Collection.php
-       ├── Cookie.php
-       ├── DB.php
-       ├── alpha
-    ├──config.php
-│   └── functions.php
-├── kernel                     Optimized assembly kernels for CPU architectures
-│   ├── alpha
-│   ├── arm
-│   ├── arm64
-│   ├── generic                General kernel codes by C.
-│   ├── ia64
-│   ├── mips64
-│   ├── power
-│   ├── sparc
-│   ├── x86
-│   └── x86_64
-├── lapack                      Optimized LAPACK codes
-│   ├── getf2
-│   ├── getrf
-│   ├── getrs
-│   ├── laswp
-│   ├── lauu2
-│   ├── lauum
-│   ├── potf2
-│   ├── potrf
-│   ├── trti2
-│   └── trtri
-├── lapack-netlib               LAPACK codes from netlib
-├── reference                   BLAS Fortran reference implementation
-├── test                        Test codes for BLAS
-└── utest                       Regression test
-
-```
 
 
 
