@@ -3,6 +3,16 @@
 ###Code access
 You can find and download in the code [page](https://github.com/moria0525/MadeinJLM-students)
 
+###Summary of API options
+|       | Action                  | Description   |Page | 
+|-------|-----------------------|-------------|----|
+|   1   |Sign up      | Sign up to the site, with your name, password and a unique e-mail. Of course you'll have to confirm your password |/login|
+|   2   |Sign in      | Sign in to your account with e-mail and password, in order to view and edit profile  |/login|
+|   3   |Forgot password      |Reset your password by getting an e-mail to you registered e-mail |/reset-password|
+|   4   |Change password      | Change your password to a new one, using your mail and your current password. Of course you'll have to confirm it |/change-password|
+|   5   |Change status      | Change your status by clicking the button. The options are: looking for a job (green) and not looking for a job (red). When switching to "not looking", a pop-up menu will be open and the user will submit his reason for the change |/profile|
+|   6   |Edit profile-item      | By clicking the wanted field/picture, the user can edit that field's content or change his profile picture. Also, upload or delete a CV file.  |/profile|
+
 ###Project code
 The code is managed on 'github', and written the following languages:
 * HTML
@@ -144,7 +154,6 @@ It is highly recommended to work with local host, such as XAMPP, to check yours 
 
 ###Bugs
 * For bugs support please contact the [team](https://github.com/moria0525/MadeinJLM-students/wiki/Team)
-
 
 
 
