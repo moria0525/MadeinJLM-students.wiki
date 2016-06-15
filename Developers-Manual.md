@@ -14,28 +14,28 @@ The code is managed on 'github', and written the following languages:
 ###client side- angular
 route, directive, services, controller
 
-
 ###server side- angular
 route in htaccess, classes, API
-
-
-
-
-
-
-
-
-
-
-
-
 
 ###License
 This code is open-source, under the copy-rights "Azrieli - Jerusalem Collage of Engineering".
 
 ###Directory structure and files in the project
+The project is divided in to several folders, every folder had it's files:
+* api-files
+* core - all php files such as classes etc. 
+* css
+* img
+* js
+* uploads
+* view - all the html files for angular
+plus: .htaccess, index.html, api.php, index.html
+
 ###Compilation & Running
+There is no need in compiling and running, just entering the url. Also a recommendation is written in checking section on how to work.
+
 ###Checking
+It is highly recommended to work with local host, such as XAMPP, to check yours changes before you commit it.
 
 ###Bugs
 * For bugs support please contact the [team](https://github.com/moria0525/MadeinJLM-students/wiki/Team)
