@@ -27,6 +27,8 @@ We divided into two separate parts of the system depend on each other. The serve
 Client-side part is built from HTML, CSS, ANGULAR and consists of view, controller, directive, route, factory, filter.
 Server-side part is built from PDO, PHP, htaccess and consists of API, route, Classes.
 
+<img src="https://github.com/moria0525/MadeinJLM-students/blob/master/docs/chain.jpg">
+
 View -Responsible for site visibility. <br>
 Controller-Responsible for functionality. <br>
 Service- Responsible for communication with the API. <br>
@@ -192,7 +194,6 @@ It is highly recommended to work with local host, such as XAMPP, to check yours 
 
 ###Bugs
 * For bugs support please contact the [team](https://github.com/moria0525/MadeinJLM-students/wiki/Team)
-
 
 
 
