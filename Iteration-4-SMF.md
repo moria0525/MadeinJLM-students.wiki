@@ -63,11 +63,11 @@ We tested ourselves using the local host method, which we've used during the who
 
 Points summary: total 65 points.
 
-##Code Review - to finish!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+##Code Review
 * Think-Smart: [Code Comment](https://github.com/moria0525/MadeinJLM-students/commit/508eec685429c6785f13634f27ecfc017a5c0c1b)
 * moria0525: [Code Comment](https://github.com/moria0525/MadeinJLM-students/commit/eec2db0d71f46ac1da2b4eaf5cf5461a19a09f20)
 * Dor-H: [Code Comment](https://github.com/moria0525/MadeinJLM-students/commit/eec2db0d71f46ac1da2b4eaf5cf5461a19a09f20)
-* alonshmilo: [Code Comment](#) change
+* alonshmilo: [Code Comment](https://github.com/moria0525/MadeinJLM-students/commit/153df0eb81e5447aa5c8b37f842d17560c2d11b2#commitcomment-17872615)
 * sh00ki: no commits, on reserve duty in IDF
 
 
